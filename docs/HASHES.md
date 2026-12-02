@@ -9,8 +9,8 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | 02_FROZEN_v3.4.md | vigente | 613070c6b6d3aa5b5286f913c9bb8f222defddb44e80ab3b97aa25729643b429 |
 | 13_Diseno_Completo_Universal_Critico.md | vigente | faab2d74381e16ff53a390f243a77d98e7642d6efb65cd6d7106f61d84a87bd0 |
 | 03_rubric.yaml | vigente | 54c7e629bfe03511cea9b7ffd8661709c51cbd2d093b1544b61f27f32cc6eb2f |
-| 04_critic.config.yaml | vigente | 0d9871215bf057c96876d10952edb9250e552bc4b9151fd6dee2f861262710a5 |
-| CHANGELOG.md | vigente | 5504ee49bd7ba42ea7a5ee990236d9b29d6e78d665c38b4f6225733006b07b65 |
+| 04_critic.config.yaml | vigente | c9965aa918b29d29119f68c19585c1048a7faec5ef482fc2a1e5bb85bf4edadd |
+| CHANGELOG.md | vigente | b6a52d9f2b4ec2289b4e65c007cf07d58207786d26e5402d0ab005d2890bc994 |
 | LECCIONES_APRENDIDAS.md | vigente | dbd795d0b48d599dd211f329d7263f4afdb33f8ad4696500855ce4fef9e4cb32 |
 | INCIDENTES.md | vigente | 131db8c09483f1082a4d172a299e651d9b00f808a1cc591aafb2b48c9ea7aff3 |
 | README_PRODUCTO.md | vigente | d51f1a30a80479b5d9161dbc459d88b0859e5b421677fc5bcdec22763ad434ef |
@@ -41,9 +41,9 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | CONTRIBUTING.md | vigente | c7923a786429eafb96b2059c069f08575b7883cda538241c53f62be4a0dcb374 |
 | docs/en/README.md | vigente | ecc99ef8403b84c57e0785f60703f61879430678f7296e92b79f20e7f94b496a |
 | docs/en/AUTHORSHIP.md | vigente | 7efd0e4dd48cde3db92286f59a8f798f3e8cc91857701ad6abc13489830c7708 |
-| docs/en/CHANGELOG.md | vigente | b2b8737ec801e214f6ca1f26b879d54bbd27b1af21de1415bc9640b58884b99f |
+| docs/en/CHANGELOG.md | vigente | a419420c1c8dfd3dbf617f10d832efa56ff5242730ee8aea10a20b1e066772a1 |
 | docs/en/UNIVERSAL_DESIGN.md | vigente | 78cb2be20e6299ef0110b0ac2aec41ffac50df60195c3d9e9d0b19e3344efcfe |
-| docs/TRANSLATION_STATUS.json | vigente | 46d204acfa355801a3ee572926499476f63d9c37857af8da633ea61a290f70ef |
+| docs/TRANSLATION_STATUS.json | vigente | 35de7328830886963aed48ef5fc2f8fd0336d5eda38b96379755a2ea34fb2116 |
 | docs/LANGUAGES.md | vigente | 3ca1f7d24e272a63c8d5ad0a502bb84404809bbaf99b3e7d5aecca71d6fc3da6 |
 | tests/test_crlf_checkout.py | vigente | 0a83b2290333e0b270d39b2c25e1e5a6171bdaf20999bdb0c574cf26b9ac0290 |
 | scripts/package_bilingual.py | vigente | a85f2fb0f1bdecea829e7c30093d83ce735b4e1afa70a6502cc8a65a729cbe23 |
@@ -52,3 +52,4 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | pyproject.toml | vigente | 49cbaea90b639eb1b3f6f39a19023f59450024c2b843688a01eb278b4976b537 |
 | setup.py | vigente | 904754af7e802700e489abcc5649271537bf08a65651b9635db5ab8680e134cb |
 | AUTHORS | vigente | 3c0ac1414f46b74f7c2eccb8c793f8405dc2a27b406dc1bc030a97b38dc26648 |
+| docs/propuestas/CAMBIO-17-REFERENCIA-ERP-NEUTRA.md | vigente | 518f06fee1e41e5a7e0663a641e5ffe1cf4a726768b1866ec3e4e0284a73b77c |

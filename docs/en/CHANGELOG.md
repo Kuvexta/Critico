@@ -20,8 +20,13 @@
   `pyproject.toml` mark Kuvexta.
 - **Cleanup:** host-platform names are removed from the universal design and
   personal names from attribution/community records; the project author is
-  KUVEXTA GROUP. Historical text now uses the role “Management”; original
+  Kuvexta. Historical text now uses the role “Management”; original
   literals remain in the private governance archive.
+- **CAMBIO-17 (frozen config):** `04_critic.config.yaml` uses the neutral
+  identifier `plataforma_terceros` in the `E-3` description instead of the
+  ERP vendor name. `config_hash` is recalculated and the manifest and
+  `docs/HASHES.md` are regenerated; behavior and `critic_version` (3.6.0) do
+  not change. Proposal: `docs/propuestas/CAMBIO-17-REFERENCIA-ERP-NEUTRA.md`.
 - **Tests:** battery 99/100 (1 not verifiable), suite 213/214 (1 skipped),
   freeze, release guard, generator and manifest green; gitleaks over the full
   history: 0 findings. See `README.md` for scope and limits.

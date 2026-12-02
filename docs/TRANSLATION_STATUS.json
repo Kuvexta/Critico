@@ -36,8 +36,8 @@
     {
       "source": "CHANGELOG.md",
       "translation": "docs/en/CHANGELOG.md",
-      "source_sha256": "5504ee49bd7ba42ea7a5ee990236d9b29d6e78d665c38b4f6225733006b07b65",
-      "translation_sha256": "b2b8737ec801e214f6ca1f26b879d54bbd27b1af21de1415bc9640b58884b99f",
+      "source_sha256": "b6a52d9f2b4ec2289b4e65c007cf07d58207786d26e5402d0ab005d2890bc994",
+      "translation_sha256": "a419420c1c8dfd3dbf617f10d832efa56ff5242730ee8aea10a20b1e066772a1",
       "source_language": "es",
       "translation_language": "en",
       "status": "complete_translation",

@@ -21,7 +21,7 @@
   "files": [
     {
       "path": "04_critic.config.yaml",
-      "sha256": "0d9871215bf057c96876d10952edb9250e552bc4b9151fd6dee2f861262710a5"
+      "sha256": "c9965aa918b29d29119f68c19585c1048a7faec5ef482fc2a1e5bb85bf4edadd"
     },
     {
       "path": "plataformas/antigravity/critico/SKILL.es.md",
@@ -600,5 +600,5 @@
       "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
     }
   ],
-  "aggregate_sha256": "f1901ce92b8273f487bc6a080c6c73feb25971244b18c6a8710d54738be5b660"
+  "aggregate_sha256": "3fa4438c83682a36a0a02a0c4b3fb6022d8a3340b8a9a63063564e5429621452"
 }

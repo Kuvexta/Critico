@@ -22,9 +22,13 @@
   documentación universal y los nombres personales de los archivos de
   atribución, comunidad y registro; el autor del proyecto es Kuvexta y el copyright se atribuye a The Kuvexta Authors (`AUTHORS`).
   Donde el texto histórico citaba una persona, se usa el rol «Dirección»; los
-  literales originales constan en el archivo privado de gobernanza. En la
-  configuración congelada (`04_critic.config.yaml`) queda una referencia
-  técnica al ERP que no se toca sin un CAMBIO y su autorización.
+  literales originales constan en el archivo privado de gobernanza.
+- **CAMBIO-17 (configuración congelada):** `04_critic.config.yaml` usa el
+  identificador neutro `plataforma_terceros` en la descripción de `E-3`, en
+  lugar del nombre comercial del ERP. Se recalcula `config_hash`, se regeneran
+  manifiesto y `docs/HASHES.md`; no cambia el comportamiento ni
+  `critic_version` (3.6.0). Ficha:
+  `docs/propuestas/CAMBIO-17-REFERENCIA-ERP-NEUTRA.md`.
 - **Pruebas:** batería 99/100 (1 no comprobable), suite 213/214 (1 omitida),
   freeze, guarda, generador y manifiesto en verde; gitleaks sobre todo el
   historial: 0 hallazgos. Detalle y límites en `README.md`.
