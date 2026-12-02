@@ -21,9 +21,9 @@ fuente canónica. Antes de ejecutar un encargo, léela allí.
 ```yaml
 canon_path: Kuvexta/Gobernanza@main                           # canon desde 2026.11.06 (U11): se escribe por PR y gana main; la carpeta T1 local se sincroniza desde el repo
 canon_version: 2026.11.06                                       # VERSION=… del canon
-canon_sha256:                                                   # VERSION y SHA256SUMS de Kuvexta/Gobernanza tras su corrección mecánica del 25/11/2026 (ronda 2, Gobernanza@14ee898b)
-  VERSION: e70673b8635208d7012effc80cf28a47a2c692dcad9352e604a572d29057e4de
-  SHA256SUMS: cda6d0a38d04e650a2051b7991c4857c2570e0319a5d6c40f293e1a2c92bd1d0
+canon_sha256:                                                   # VERSION y SHA256SUMS de Kuvexta/Gobernanza@main al 02/12/2026 (verificados contra main)
+  VERSION: e286d604200c66e2a9b4cb9374b8d1e26b62a0294196aed36605240faf3a1876
+  SHA256SUMS: f4a808a11c48c5df5564b2b0b9968767cea62f92c2e096010d24b11b6ecbc070
 precedence: canon > encargo > AGENTS.md > resto del repositorio   # ante conflicto, manda el de la izquierda; si choca, detente y avisa
 stale_if_mismatch: true   # si VERSION o SHA256SUMS del canon no coinciden con estos hashes, este puntero está DESACTUALIZADO:
                           # no apliques de memoria lo que creas que dice el canon; léelo y avisa para actualizar el puntero
@@ -83,13 +83,13 @@ hace pull automático y corrige la deriva de las copias locales
 dos veces es seguro) y con bitácora JSONL. Está **automatizado con systemd**
 (unidad `kuvexta-reconciliar.timer`, cada 10 minutos) en la estación de
 trabajo; el CI de GitHub Actions es la segunda red (verifica cada push).
-No borra archivos: los borrados los hace Andrés con hash y acta.
+No borra archivos: los borrados los hace el responsable designado por Dirección con hash y acta.
 
 ## Si un usuario (o tú) quiere mejorar el Crítico
 
 - Lee [`CONTRIBUTING.md`](CONTRIBUTING.md): mapa de archivos (qué se cambia
   dónde), qué está congelado, y el flujo de propuesta numerada (CAMBIO) que
-  decide Andrés con «OK <8hex>».
+  decide la Dirección con «OK <8hex>».
 - Ejemplo: un sub-perfil nuevo vive en `04_critic.config.yaml`
   (`profiles.universals.<macro>.sub_profiles`) y exige recalcular
   `config_hash`.

@@ -1270,12 +1270,12 @@ Cualquier organización que adopte al Crítico cablea **cinco piezas** — todas
 | :---- | :---- | :---- | :---- | :---- |
 | stack_1 | Análisis / Determinista | tech | tech.code | frozen ✓ |
 | stack_2 | Render F6 (Remotion/FFmpeg) | tech | tech.infra | frozen ✓ (render farm = infra) |
-| stack_3 | **ERP S07 (Odoo)** | tech | tech.infra | *corregir — hoy dice placeholder «tech.data»* |
+| stack_3 | **ERP S07 (plataforma de terceros)** | tech | tech.infra | *corregir — hoy dice placeholder «tech.data»* |
 | stack_4 | UI (React/Next + kit ui) | business *(congelado)* → **proponer `tech.ui`** | business.product → tech.ui | ⚠ verificar |
 | stack_5 | Protocolo universal (Markdown+JSON+hooks) | legal *(congelado)* → **proponer `tech.spec`** | legal.contracts → tech.spec | ⚠ verificar |
 | stack_seguridad | Sub-stack de seguridad | tech | tech.code | frozen ✓ |
 
-**Hooks del Crítico por stack (BZ-109):** stacks 1 (adopciones), 2 (gate legal), 4 (GATE B de despliegue), 5 (todo el lote) + sub-stack Seguridad (pre-mortem de hallazgos). **Stack 3 aún no tiene hook definido** — candidato natural: pre-mortem de cambios de configuración y migraciones Odoo.
+**Hooks del Crítico por stack (BZ-109):** stacks 1 (adopciones), 2 (gate legal), 4 (GATE B de despliegue), 5 (todo el lote) + sub-stack Seguridad (pre-mortem de hallazgos). **Stack 3 aún no tiene hook definido** — candidato natural: pre-mortem de cambios de configuración y migraciones del ERP.
 
 **Puntos de sincronización detectados (informados, no ejecutados — modo lectura):**
 

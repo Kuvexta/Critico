@@ -4,7 +4,12 @@
 
 **Project author: KUVEXTA GROUP.** See [AUTHORSHIP.md](AUTHORSHIP.md).
 
-Documentation update of 2026-10-27: the [license catalogue](licensing/README.md) contains reference texts, comparisons and drafts for a later decision. **No new alternative is active.** The existing abbreviated LICENSE declaration is preserved and requires review before distribution.
+Licensing update of 2026-12-02: code is **Apache-2.0** ([LICENSE](../../LICENSE),
+with [NOTICE](../../NOTICE)) and documentation is **CC BY 4.0**
+([LICENSE-docs](../../LICENSE-docs)). The 2026-10-27 draft catalogue was removed;
+previously published versions keep MIT and CC BY-SA 4.0, as recorded in
+[CHANGELOG.md](CHANGELOG.md). The usage guide is
+[USO_RESPONSABLE.md](../../USO_RESPONSABLE.md).
 
 The preceding package is `entrega/licencias-v1/critico-con-opciones-licencia-v1.zip`; its manifest is `entrega/licencias-v1/MANIFIESTO_SHA256.json`. The closure-v1 manifests and results are historical evidence for the code tested then. In that ZIP, original reports remain under `entrega/` and the license-update report under `entrega/licencias-v1/`. Its checks were documentary and integrity checks, not a rerun of the suite.
 

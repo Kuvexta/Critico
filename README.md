@@ -36,6 +36,33 @@ en `CHANGELOG.md`.
 - Python **≥ 3.10**
 - `pip install -r requirements.txt` (`pyyaml>=6.0`, `jsonschema>=4.20`)
 
+## Instalación
+
+```bash
+git clone https://github.com/Kuvexta/Critico.git
+cd Critico
+python3 -m venv .venv
+source .venv/bin/activate          # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python3 critico_cli.py --help
+```
+
+El paquete de PyPI está preparado en `pyproject.toml` (nombre `critico`,
+versión `1.1.0`), pero **no se ha publicado**. Para instalar el CLI como
+paquete local:
+
+```bash
+pip install .
+critico --help
+```
+
+Para usar la skill de revisión (OpenCode), copia `skills/critico/` a
+`~/.config/opencode/skills/critico/` (Linux/macOS) o a
+`%USERPROFILE%\.config\opencode\skills\critico` (Windows). Para otro cliente,
+instala **una sola** variante de `plataformas/` en la ruta que indica su
+README. Los comandos slash se copian de `commands/` a
+`~/.config/opencode/command/`.
+
 ## Estructura
 
 | Carpeta / archivo | Contenido |
@@ -82,6 +109,37 @@ python3 scripts/outcome_runner.py metricas --bitacora bitacora.jsonl
 (lista macro-perfiles y sub-perfiles con su guía de dimensiones) y `hash`
 (SHA-256 de un archivo para evidencias).
 
+## Estado de las pruebas
+
+Resultado de la última ejecución local (2026-12-02, Linux, Python 3.12.3),
+antes de la preparación comunitaria. No se extrapola a otros entornos:
+
+| Comprobación | Resultado |
+|---|---|
+| Batería `probar_todo.py` | **99 aprobadas, 0 fallidas, 1 no comprobable** (100) |
+| Suite `pytest tests/` | **213 pasan, 1 se omite** (214 recogidas) |
+| `scripts/verify_freeze.py` | Freeze OK: v3.6.0 |
+| `scripts/verificar_release.py` | OK: versión 01.01.00 consistente |
+| `scripts/package_cli_ide_skills.py --check` | OK: 13 variantes, 250 archivos |
+| `scripts/build_manifest.py --check` | OK: 145 archivos |
+| `python3 -m pip wheel . --no-deps --no-build-isolation` | OK: wheel `critico-1.1.0` |
+| CLI instalado desde el wheel (`triage` + `validar --borrador`) | OK |
+| gitleaks sobre todo el historial | 0 hallazgos |
+
+La prueba no comprobable de la batería es «sin permiso de lectura: denegación no
+efectiva en este entorno». La prueba omitida de `pytest` es
+`tests/test_agents_pointer.py` (el canon privado no está definido en esta
+copia). `docs/SUITE_BASELINE` fija el umbral en 214.
+
+**Nunca se ejecutaron** (y no se declaran como probadas): la instalación y el
+descubrimiento reales en los 12 clientes de `plataformas/`; el comportamiento
+del modelo dentro de cada cliente; la matriz Windows/macOS del producto; una
+campaña real de BUP contra el ERP; la **publicación en PyPI** (el paquete se
+construye, no se sube); y cualquier certificación independiente. El
+CI de GitHub Actions ejecuta la batería, el freeze, la guarda, el generador, el
+manifiesto, gitleaks y el escaneo público en Ubuntu; el resultado del CI no se
+sustituye por esta tabla.
+
 ## Dimensiones y perfiles
 
 - **108 dimensiones** en la rúbrica congelada (`03_rubric.yaml`); el triage
@@ -98,18 +156,23 @@ python3 scripts/outcome_runner.py metricas --bitacora bitacora.jsonl
   actualización del freeze.
 - Los registros no se editan: una corrección es una **adenda** que referencia
   el original por hash.
-- Los borrados los ejecuta el **responsable designado por Dirección** (encargado de la dirección o responsable del proceso; perfil inicial: Andrés), por ítem, con hash y acta.
-- Batería actual del repo: **100/100** · suite de **166 tests**:
-  materializada (166/166) con ratchet en CI (`docs/SUITE_BASELINE`).
+- Los borrados los ejecuta el **responsable designado por Dirección** (encargado de la dirección o responsable del proceso), por ítem, con hash y acta.
+- Batería actual del repo: **99/100** (1 no comprobable) · suite de **214
+  pruebas** (213 pasan, 1 se omite) con ratchet en CI
+  (`docs/SUITE_BASELINE`). El detalle está en «Estado de las pruebas».
 
 ## Límites honestos
 
 - Herramienta de análisis **defensivo**; no sustituye la decisión humana: las
-  autorizaciones y decisiones son siempre del usuario.
+  autorizaciones y decisiones son siempre del usuario. La guía de uso está en
+  [`USO_RESPONSABLE.md`](USO_RESPONSABLE.md).
 - Una revisión textual con la skill **no certifica** cumplimiento de esquemas;
   eso exige correr el CLI sobre el artefacto real.
 - **Sin certificación independiente declarada**: lo que no se demuestra, se
   declara como pendiente.
+- La tabla de pruebas de este README describe una ejecución local; no acredita
+  los clientes, sistemas operativos ni campañas que allí se declaran como no
+  ejecutados.
 
 ## Nota sobre scripts históricos
 
@@ -122,7 +185,15 @@ archivo privado retirados del repo público (inventario en Kuvexta/Ecosistema).
 
 - **Etapa: definitivo (`01`)** — release 01.00.00 CORTADO (2026-10-29); lo no demostrado se sigue
   declarando como pendiente.
-- **Licencia:** código MIT · documentación CC BY-SA 4.0 (ver `LICENSE`).
+- **Autor:** Kuvexta ([`AUTHORS`](AUTHORS)); copyright de The Kuvexta Authors ([`NOTICE`](NOTICE)).
+- **Licencia:** código **Apache-2.0** ([`LICENSE`](LICENSE), con
+  [`NOTICE`](NOTICE)) · documentación **CC BY 4.0**
+  ([`LICENSE-docs`](LICENSE-docs)). Las versiones ya publicadas (hasta
+  `01.01.00`) conservan MIT y CC BY-SA 4.0; el cambio no es retroactivo. Guía
+  de uso: [`USO_RESPONSABLE.md`](USO_RESPONSABLE.md).
+- **Comunidad:** [`CONTRIBUTING.md`](CONTRIBUTING.md) (DCO 1.1),
+  [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) (Contributor Covenant 2.1) y
+  [`SECURITY.md`](SECURITY.md).
 - **Skill para OpenCode (distribución principal):** copiar `skills/critico/` a
   `~/.config/opencode/skills/critico/` (Linux/macOS) o
   `%USERPROFILE%\.config\opencode\skills\critico` (Windows).

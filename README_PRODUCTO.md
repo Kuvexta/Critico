@@ -2,13 +2,18 @@
 
 > **Documento histórico (cierre-v1, entrega local).** El repositorio público
 > actual se describe en el [`README.md`](README.md) canónico. Las rutas que
-> este documento cita (`entrega/…`, `licencias/…`) pertenecen al **archivo
-> privado**, fuera de este repositorio.
+> este documento cita (`entrega/…`) pertenecen al **archivo privado**, fuera de este repositorio.
 
 **Autor del proyecto: KUVEXTA GROUP.** Véase [AUTORIA.md](AUTORIA.md).
 
 
-Actualización documental del 27/10/2026: [catálogo de licencias](licencias/README.md) con textos de referencia, comparativa y borradores para decidir más adelante. **Ninguna alternativa nueva está activada.** La declaración abreviada existente en LICENSE se conserva y requiere revisión antes de distribuir.
+Actualización de licencias del 02/12/2026: el código pasa a **Apache-2.0**
+([LICENSE](LICENSE), con [NOTICE](NOTICE)) y la documentación a **CC BY 4.0**
+([LICENSE-docs](LICENSE-docs)). El catálogo de borradores del 27/10/2026 se
+retiró; las versiones ya publicadas conservan MIT y CC BY-SA 4.0, como consta
+en [CHANGELOG.md](CHANGELOG.md). Guía de uso:
+[USO_RESPONSABLE.md](USO_RESPONSABLE.md). Este documento conserva su valor
+histórico y las rutas `entrega/…` que cita pertenecen al archivo privado.
 
 El paquete actualizado está en `entrega/licencias-v1/critico-con-opciones-licencia-v1.zip`. Su manifiesto vigente está en `entrega/licencias-v1/MANIFIESTO_SHA256.json`; los manifiestos y resultados de cierre-v1 son evidencia histórica del código probado. Dentro del ZIP, los informes originales permanecen bajo `entrega/` y el informe de esta actualización bajo `entrega/licencias-v1/`. Las nuevas comprobaciones son documentales y de integridad, no una repetición de la batería.
 

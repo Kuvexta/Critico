@@ -1262,12 +1262,12 @@ Any adopting organization connects **five pieces**, all additive; none changes t
 | :-- | :-- | :-- | :-- | :-- |
 | stack_1 | Analysis / Deterministic | tech | tech.code | frozen ✓ |
 | stack_2 | Render F6 (Remotion/FFmpeg) | tech | tech.infra | frozen ✓ (render farm = infrastructure) |
-| stack_3 | **ERP S07 (Odoo)** | tech | tech.infra | Correct: currently the placeholder “tech.data” |
+| stack_3 | **ERP S07 (third-party platform)** | tech | tech.infra | Correct: currently the placeholder “tech.data” |
 | stack_4 | UI (React/Next + UI kit) | business (frozen) → propose tech.ui | business.product → tech.ui | Verify |
 | stack_5 | Universal protocol (Markdown+JSON+hooks) | legal (frozen) → propose tech.spec | legal.contracts → tech.spec | Verify |
 | stack_seguridad | Security sub-stack | tech | tech.code | frozen ✓ |
 
-**Critic hooks by stack (BZ-109):** stacks 1 (adoptions), 2 (legal gate), 4 (deployment GATE B), 5 (whole batch), plus Security (findings pre-mortem). Stack 3 has no defined hook yet; a natural candidate is pre-mortem review of Odoo configuration changes and migrations.
+**Critic hooks by stack (BZ-109):** stacks 1 (adoptions), 2 (legal gate), 4 (deployment GATE B), 5 (whole batch), plus Security (findings pre-mortem). Stack 3 has no defined hook yet; a natural candidate is pre-mortem review of ERP configuration changes and migrations.
 
 **Synchronization points found (reported, not executed; read-only):**
 1. Blueprint §3 declares eight angles; operations already use eleven (the three ⭐). Align it to eleven, citing §5 here.

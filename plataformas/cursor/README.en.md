@@ -15,7 +15,7 @@ This package is prepared, not installed. It provides the same critical-review me
 ## Installation by the destination maintainer
 1. Verify the distribution's MANIFEST_SHA256.json before unpacking. Choose this variant, not every variant with the same name.
 2. In an authorized project/user location, copy the whole **critico** folder, preserving its name and relative references. The destination must contain critico/SKILL.md directly, not critico/critico/SKILL.md. Do not overwrite an existing critico: review that conflict first.
-3. Retain LICENSE, AUTORIA.md and the pending-license record with the distribution. Do not copy the entire multi-platform delivery into a directory that automatically discovers skills.
+3. Retain LICENSE, LICENSE-docs, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md and AUTORIA.md with the distribution. Do not copy the entire multi-platform delivery into a directory that automatically discovers skills.
 4. Refresh discovery as your host requires, inspect the recognized metadata and select critico explicitly with the artifact to review.
 5. Run the acceptance scenarios below with host write/command permissions restricted by the maintainer. None of those host operations were performed by this packager.
 
@@ -44,9 +44,13 @@ Kuvexta context is optional and never grants workspace access.
 Static checks verify structure, original method preservation and stated boundaries. They do not establish model behavior. Actual discovery, invocation and read-only behavior remain pending per client/version.
 
 ## Provenance and licensing
-[LICENSE](LICENSE), [AUTORIA.md](AUTORIA.md) and [pending selection](licencias/DECISION_PENDIENTE.json) are exact copies. No new license is selected. This is a focused skill distribution, not a copy of Python or its dependencies.
-
-AUTORIA.md intentionally retains three links into the full product's licensing/translation documentation. Those historical targets, and reference-text paths in the pending decision JSON, belong to the full bilingual package and are not included here. They are not runtime skill dependencies. Consult the source package before licensing/distribution decisions:
+Code is licensed under **Apache-2.0** ([LICENSE](LICENSE)) and documentation
+under **CC BY 4.0** ([LICENSE-docs](LICENSE-docs)); [NOTICE](NOTICE),
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md),
+[USO_RESPONSABLE.md](USO_RESPONSABLE.md) and [AUTORIA.md](AUTORIA.md) are
+included. This is a focused skill distribution, not a copy of Python or its
+dependencies. Previously published versions keep their original MIT and
+CC BY-SA 4.0 terms; the change is not retroactive.
 
 critico-bilingual-v1.zip
 
