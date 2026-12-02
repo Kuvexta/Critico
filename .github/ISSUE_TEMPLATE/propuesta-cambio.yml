@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Toda mejora llega como **propuesta numerada** y la decide Andrés con la
+        Toda mejora llega como **propuesta numerada** y la decide la Dirección con la
         frase «OK <8hex>». Revisa `CONTRIBUTING.md` (mapa de archivos y qué
         está congelado) antes de enviar. Una propuesta no es un cambio directo.
   - type: input

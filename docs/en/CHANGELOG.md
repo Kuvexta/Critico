@@ -4,6 +4,33 @@
 
 > Organized by date. System v3.3.0 frozen; manual document v1.0.0; universal design v1.1.0.
 
+## Unreleased — community readiness (2026-12-02)
+
+- **Licenses:** code moves to **Apache-2.0** (`LICENSE` + `NOTICE`) and
+  documentation to **CC BY 4.0** (`LICENSE-docs`). The responsible-use clause
+  leaves `LICENSE` and becomes a separate guide in `USO_RESPONSABLE.md`.
+  Previously published versions — through `01.01.00` — keep **MIT** for code
+  and **CC BY-SA 4.0** for documentation; the change is not retroactive.
+  `licencias/` (inactive drafts) is removed; third-party notices are preserved
+  in `THIRD_PARTY_NOTICES.md`.
+- **Community:** `CONTRIBUTING.md` with DCO 1.1, `CODE_OF_CONDUCT.md`
+  (Contributor Covenant 2.1), `SECURITY.md`, and issue/PR templates.
+- **Authorship:** `NOTICE` uses “Copyright 2026 The Kuvexta Authors”;
+  `AUTHORS` declares Kuvexta and a collaborators section; `README.md` and
+  `pyproject.toml` mark Kuvexta.
+- **Cleanup:** host-platform names are removed from the universal design and
+  personal names from attribution/community records; the project author is
+  Kuvexta. Historical text now uses the role “Management”; original
+  literals remain in the private governance archive.
+- **CAMBIO-17 (frozen config):** `04_critic.config.yaml` uses the neutral
+  identifier `plataforma_terceros` in the `E-3` description instead of the
+  ERP vendor name. `config_hash` is recalculated and the manifest and
+  `docs/HASHES.md` are regenerated; behavior and `critic_version` (3.6.0) do
+  not change. Proposal: `docs/propuestas/CAMBIO-17-REFERENCIA-ERP-NEUTRA.md`.
+- **Tests:** battery 99/100 (1 not verifiable), suite 213/214 (1 skipped),
+  freeze, release guard, generator and manifest green; gitleaks over the full
+  history: 0 findings. See `README.md` for scope and limits.
+
 ## 01.01.00 — unreleased (tag pending Dirección's literal) — CRITICO-SKILL-02
 
 - Product release: skill v3.6 with mode/binding (AUTOCONTROL vs INDEPENDIENTE, independence card, `artifact_binding`), undeclared-case matrix, gate precedence, `control_cost`, optional scorecard, integrations reference (C1–C7); 13 variants regenerated with the existing generator (`--check` byte for byte); reproducible `MANIFEST.json`; public scan gate (gitleaks + baseline scanner); skill-contract golden set (`python -m evals.cli --skill-version old|new`).

@@ -9,7 +9,7 @@ Date / Fecha: 2026-10-27. Author / Autor: **KUVEXTA GROUP**.
 - [English schema guide](en/SCHEMA_GUIDE.md) · [Guía de esquemas](es/SCHEMA_GUIDE.md)
 - [English skill](../skills/critico/SKILL.md) · [Skill en español](../skills/critico/SKILL.es.md)
 - [English Kuvexta prompt](../prompts/critic_system.en.md) · [Prompt en español](../prompts/critico_system.md)
-- [English license catalogue](en/licensing/README.md) · [Catálogo original](../licencias/README.md)
+- [Licensing record](TRANSLATION_STATUS.json) · [Registro de traducciones](TRANSLATION_STATUS.json)
 - [API compatibility](API_COMPATIBILITY.md) · [Source/translation registry](TRANSLATION_STATUS.json)
 
 ## Presentation language / Idioma de presentación

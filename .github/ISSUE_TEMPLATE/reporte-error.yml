@@ -3,11 +3,16 @@ description: Reportar un fallo del Crítico (CLI, batería, esquemas, skill)
 title: "Error: "
 labels: ["error"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        No publiques secretos, datos personales ni detalles explotables. Para
+        vulnerabilidades usa `SECURITY.md` (Security → Advisories).
   - type: input
     id: version
     attributes:
       label: Versión
-      placeholder: "Release 00.02.03 · v3.4.0"
+      placeholder: "Release 01.01.00 · critic_version 3.6.0"
     validations:
       required: true
   - type: textarea

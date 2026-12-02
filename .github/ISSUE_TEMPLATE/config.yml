@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Código de conducta
+    url: https://github.com/Kuvexta/Critico/blob/main/CODE_OF_CONDUCT.md
+    about: Contributor Covenant 2.1 y canal de reporte.
+  - name: Seguridad
+    url: https://github.com/Kuvexta/Critico/blob/main/SECURITY.md
+    about: Reporta vulnerabilidades por el canal privado; no abras un issue con detalles explotables.
+  - name: Cómo contribuir
+    url: https://github.com/Kuvexta/Critico/blob/main/CONTRIBUTING.md
+    about: DCO 1.1, mapa de archivos, freeze y flujo CAMBIO.

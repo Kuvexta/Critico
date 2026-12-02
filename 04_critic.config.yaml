@@ -2,7 +2,7 @@
 # critic.config.yaml — Crítico v3.6.0 (M1 ángulo 15 · M2 Pre-Report Gate · M3 scorecard)
 # ============================================================
 critic_version: 3.6.0
-config_hash: "9aabf3a9b34f3b757478d1c73ba312229241dc02760ce77c5530c0a62d9a7406"
+config_hash: "2b10766894680d93eeaab4b8a6eba7bb4614faec112029cf570bd015164a3e58"
 frozen: true
 # --- Guardrails de ejecución ---
 execution:
@@ -78,7 +78,7 @@ integration:
     E-3:
       macro_profile: tech
       sub_profile: tech.data
-      description: "E-3 — ERP S07 (Odoo registro + operador con adaptadores)"
+      description: "E-3 — ERP S07 (plataforma_terceros: registro + operador con adaptadores)"
       status: frozen
     E-4:
       macro_profile: tech

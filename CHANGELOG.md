@@ -1,5 +1,38 @@
 # CHANGELOG
 
+## Sin release — preparación comunitaria (02/12/2026)
+
+- **Licencias:** el código pasa a **Apache-2.0** (`LICENSE` + `NOTICE`) y la
+  documentación a **CC BY 4.0** (`LICENSE-docs`). La cláusula de uso
+  responsable sale de `LICENSE` y se publica como guía aparte en
+  `USO_RESPONSABLE.md`. Las versiones ya publicadas —hasta `01.01.00`—
+  conservan **MIT** para el código y **CC BY-SA 4.0** para la documentación;
+  el cambio no es retroactivo. Se retira `licencias/` (borradores no activados)
+  y se conservan los avisos de terceros en `THIRD_PARTY_NOTICES.md`.
+- **Comunidad:** `CONTRIBUTING.md` con DCO 1.1, `CODE_OF_CONDUCT.md`
+  (Contributor Covenant 2.1), `SECURITY.md` y plantillas de issues/PR.
+- **Autoría:** `NOTICE` usa «Copyright 2026 The Kuvexta Authors»; `AUTHORS`
+  declara Kuvexta y una sección de colaboradores; `README.md` y
+  `pyproject.toml` marcan Kuvexta.
+- **Paquete:** `pyproject.toml` + `setup.py` (hook de build) con metadatos,
+  entry points y datos para publicar `critico` en PyPI. **No se publica** en
+  este lote; el wheel `critico-1.1.0` se construye, se instala en un target
+  temporal y se prueban `triage` y `validar --borrador`.
+- **Limpieza:** se retiran las menciones a la plataforma anfitriona en la
+  documentación universal y los nombres personales de los archivos de
+  atribución, comunidad y registro; el autor del proyecto es Kuvexta y el copyright se atribuye a The Kuvexta Authors (`AUTHORS`).
+  Donde el texto histórico citaba una persona, se usa el rol «Dirección»; los
+  literales originales constan en el archivo privado de gobernanza.
+- **CAMBIO-17 (configuración congelada):** `04_critic.config.yaml` usa el
+  identificador neutro `plataforma_terceros` en la descripción de `E-3`, en
+  lugar del nombre comercial del ERP. Se recalcula `config_hash`, se regeneran
+  manifiesto y `docs/HASHES.md`; no cambia el comportamiento ni
+  `critic_version` (3.6.0). Ficha:
+  `docs/propuestas/CAMBIO-17-REFERENCIA-ERP-NEUTRA.md`.
+- **Pruebas:** batería 99/100 (1 no comprobable), suite 213/214 (1 omitida),
+  freeze, guarda, generador y manifiesto en verde; gitleaks sobre todo el
+  historial: 0 hallazgos. Detalle y límites en `README.md`.
+
 ## Sin release — puntero al canon (25/11/2026)
 
 - `AGENTS.md`: el canon de gobernanza es `Kuvexta/Gobernanza@main` desde `2026.11.06` (U11); se actualizan `canon_path` y los hashes de `VERSION` y `SHA256SUMS` (el de `SHA256SUMS` ya no coincidía con `main`). Corrección mecánica por literal de Dirección del 25/11/2026 (sha256 `8a79099ce819ccc37dde132e742e0f0999b928264a3ca6d23cebfd4557a746de`). No toca el congelado: `critic_version` sigue en `3.6.0`.
@@ -63,7 +96,7 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 - **M3 · Scorecard 5 ejes** (patrón interno BZ-20261031-030): `05_schema/verdict.yaml` propiedad OPCIONAL `scorecard` (accuracy/completeness/clarity/actionability/conciseness 0–5; si CUALQUIER eje < 5 ⇒ `evidence` obligatorio — validado con jsonschema) · `templates/verdict.yaml` ejemplo. Retrocompatible: veredictos sin scorecard siguen válidos; `$id` sin bump.
 - `04_critic.config.yaml`: `critic_version` 3.5.0→3.6.0 · `config_hash` recalculado (`b9532948…`) · `03_rubric.yaml`: `rubric_version`→3.6.0 · `scripts/verify_freeze.py` espera 3.6.0 · locales con «Freeze OK: v3.6.0».
 - **NUEVO** `docs/propuestas/PROP-M1-ANGULO15-001.md` · `PROP-M2-ANTIRRUIDO-001.md` · `PROP-M3-SCORECARD-001.md`.
-- Autorización: mandato de Andrés «si realizamos los 5 puntos» (31/10/2026, plan BZ-20261031-028/030) — commit SOLO LOCAL; push/merge/tag pendientes de OK literal (doctrina e8311ea).
+- Autorización: mandato de Dirección «si realizamos los 5 puntos» (31/10/2026, plan BZ-20261031-028/030) — commit SOLO LOCAL; push/merge/tag pendientes de OK literal (doctrina e8311ea).
 - Verificación (salida REAL, 31/10): batería `probar_todo.py` → **100 aprobadas / 0 fallidas** · scorecard validado en 4 escenarios (sin scorecard OK · 5/5 OK · 4/5 sin evidence RECHAZADO · 4/5 con evidence OK) · `verify_freeze` → Freeze OK: v3.6.0 · `verificar_release` OK · `docs/HASHES.md` regenerado.
 
 
@@ -74,7 +107,7 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 - `03_rubric.yaml`: `rubric_version` 3.4.0→3.5.0 (dimensiones, esquemas y máquina de estados INTACTOS). `scripts/verify_freeze.py`: versión esperada 3.5.0 + checks del sub-perfil. Locales es/en con «Freeze OK: v3.5.0 …».
 - **NUEVO** `docs/guia_subperfil_ops_cosecha.md` (guía normativa del bundle) · **NUEVO** `docs/propuestas/PROP-COSECHA-001.md` (propuesta numerada) · **NUEVO** `tests/test_subprofile_cosecha.py` (13 tests, FROZEN §8.4).
 - `02_FROZEN_v3.4.md`: §2/§3/§5.1/§6/§9/§10 actualizados + nota del cambio v3.5.0. `docs/SUITE_BASELINE` 153→166 (ratchet solo sube). `docs/HASHES.md` regenerado. README: mapeo de versiones y conteo de suite.
-- Autorización: mandato global de Andrés «te doy autorización para que ejecutes todo hasta el final» (**BZ-20261030-136**, 2026-10-30) — cubre propuesta, implementación, verificación, commit **y push**. No existe «OK <8hex>` para esta propuesta y no se inventa; el hash del diff queda como referencia (documentado en la propuesta).
+- Autorización: mandato global de Dirección «te doy autorización para que ejecutes todo hasta el final» (**BZ-20261030-136**, 2026-10-30) — cubre propuesta, implementación, verificación, commit **y push**. No existe «OK <8hex>` para esta propuesta y no se inventa; el hash del diff queda como referencia (documentado en la propuesta).
 - Verificación (salida REAL de la terminal, 30/10): batería `probar_todo.py` → **100 aprobadas / 0 fallidas / 0 no comprobables** · suite `pytest tests/ -v` → **166 passed** (153 históricos + 13 nuevos) · `verify_freeze` → Freeze OK: v3.5.0 · `verificar_release` OK · ratchet 166 ≥ 166.
 
 
@@ -84,12 +117,12 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 - `04_critic.config.yaml → integration.bz109_stack_mapping`: tabla vieja (stack_1…stack_5, stack_seguridad) reemplazada por el Registro Canónico F/T/S/E v1: E-1…E-10, E-S1…E-S5, F1/F4–F8, T1–T5, S01–S08 (**34 entradas**). `stack_3` eliminado: la incógnita de BZ-109 queda resuelta por el registro (E-3 y T3).
 - Estados `en_construccion` (E-6…E-10, aprobados 30/10): **no existen** en el esquema del config (solo `frozen`/`pending_confirmation`) y añadirlos exigiría descongelar → registrados `status: frozen` con la condición anotada en `description` (permitido explícitamente por la propuesta MD-4, nota 3).
 - `known_gaps.stack_3_pending` marcado `cerrado — v3.4.1`. `config_hash` recalculado y verificado (SHA-256 del fichero excluyendo la línea del propio campo, convención de CONTRIBUTING) → `262e9289…`.
-- `tests/test_integration_i1.py::test_04`: **CAMBIO INTENCIONAL DE CONTRATO** — no es un ajuste para que el test pase. Aprobado por Dirección (MD-4, BZ-20261030-094 + condiciones de Andrés del 30/10). Motivo documentado DENTRO del test: «el registro F/T/S/E resuelve la incógnita stack_3; el estado viejo queda eliminado». La aserción vieja (`stack_3.status == pending_confirmation`) queda derogada; el test verifica ahora: `stack_3` ausente del mapping, las 34 entradas F/T/S/E exactas, y un stack NO mapeado con id nuevo («X-1») → `NECESITA_INFO` con `STACK_NOT_MAPPED`. Diff exacto del test preservado en el respaldo de la mutación.
+- `tests/test_integration_i1.py::test_04`: **CAMBIO INTENCIONAL DE CONTRATO** — no es un ajuste para que el test pase. Aprobado por Dirección (MD-4, BZ-20261030-094 + condiciones de Dirección del 30/10). Motivo documentado DENTRO del test: «el registro F/T/S/E resuelve la incógnita stack_3; el estado viejo queda eliminado». La aserción vieja (`stack_3.status == pending_confirmation`) queda derogada; el test verifica ahora: `stack_3` ausente del mapping, las 34 entradas F/T/S/E exactas, y un stack NO mapeado con id nuevo («X-1») → `NECESITA_INFO` con `STACK_NOT_MAPPED`. Diff exacto del test preservado en el respaldo de la mutación.
 - `02_FROZEN_v3.4.md`: §5 con la tabla nueva + nota del cambio; filas stale de §7 (deuda) y §9 (roadmap) ajustadas. Esquemas y máquina de estados INTACTOS.
 - `docs/HASHES.md` actualizado con los hashes de los tres ficheros cambiados.
-- Autorización: MD-4 aprobada por Andrés («sí», GATE C concedido — **BZ-20261030-094**) · Registro Canónico v1 `d7d2d870…`.
+- Autorización: MD-4 aprobada por Dirección («sí», GATE C concedido — **BZ-20261030-094**) · Registro Canónico v1 `d7d2d870…`.
 - Verificación (salida REAL de la terminal, 30/10): suite `pytest tests/ -v` → **153 passed in 0.37s** · batería `probar_todo.py` → **100 aprobadas / 0 fallidas / 0 no comprobables** · ratchet 153 ≥ 153 · `verify_freeze` OK · `verificar_release` OK · evals offline sin regresión.
-- Condiciones de Andrés (30/10): (1) test_04 documentado como cambio intencional con motivo y diff exacto ✔; (2) 153/153 CALCULADO, salida real de pytest ✔; (3) commit SOLO local — push, merge y tag **PROHIBIDOS** hasta el OK literal de Andrés; (4) verificación de segundo nivel por un verificador aparte (pendiente).
+- Condiciones de Dirección (30/10): (1) test_04 documentado como cambio intencional con motivo y diff exacto ✔; (2) 153/153 CALCULADO, salida real de pytest ✔; (3) commit SOLO local — push, merge y tag **PROHIBIDOS** hasta el OK literal de Dirección; (4) verificación de segundo nivel por un verificador aparte (pendiente).
 - Kit leído (P22).
 
 - La guarda cazó que el README aún citaba `01.00.00` tras el bump: corregido en la línea de release y en el mapeo. El tag `v01.00.01` se RE-APUNTÓ al commit corregido (BUP-REL-01 §7.4: solo a commits ya en main, registrado aquí).
@@ -100,7 +133,7 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 
 - (1) Mapeo de versiones decía «se emitirá cuando BUP esté listo» → release CORTADO junto a BUP (gates cerrados, suite 153/153).
 - (2) Macro-perfiles listaba 4 → son 6 congelados (tech, ops, legal, business, personal, health).
-- (3) Borrados: «los hace Andrés» → responsable designado por Dirección (paridad con BUP 01.00.03).
+- (3) Borrados: «los hace el responsable designado por Dirección» → responsable designado por Dirección (paridad con BUP 01.00.03).
 - (4) Suite 153 decía «pendiente» → materializada con ratchet en CI (SUITE_BASELINE).
 - (5) Línea de etapa contradictoria («CORTADO … llegará cuando BUP esté listo») + typo «se sigue declara» → corregidos.
 - Kit leído (P22).
@@ -197,35 +230,35 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 ## 00.02.03+ecosistema — 2026-10-28 — El know-how operativo pasa a Kuvexta/Ecosistema
 
 - Nuevo repo publico **Kuvexta/Ecosistema** (00.01.00): playbooks (mutaciones, GATE B espejo, publicacion, respaldo, limpieza, replicacion), herramientas (reconciliador canonico con config por estacion, instalador systemd), unidades del loop y plantillas.
-- `scripts/sincronizar_copias.py` de este repo queda como puntero a la copia canonica (sin borrar: los borrados los hace Andres).
+- `scripts/sincronizar_copias.py` de este repo queda como puntero a la copia canonica (sin borrar: los borrados los hace el responsable designado por Dirección).
 - AGENTS.md apunta al nuevo repo; el timer systemd de la estacion ya usa la copia canonica.
-- Autorizacion: orden directa de Andres («organizar el know-how para replicar el ecosistema», 2026-10-28).
+- Autorizacion: orden directa de Dirección («organizar el know-how para replicar el ecosistema», 2026-10-28).
 
 ## 00.02.03+gitops — 2026-10-28 — Reconciliación automática (GitOps en miniatura)
 
 - `scripts/sincronizar_copias.py` ampliado a reconciliador completo: `--pull` (git fetch + merge --ff-only, nunca reescribe historia), `--log` (bitacora JSONL), `--bup` (espejo curado de BUP en D:\, incluidos docs/diseno e INSTALACION) y salida de ciclo sano.
 - Automatizado con systemd: `kuvexta-reconciliar.timer` (cada 10 min, Persistent) + servicio oneshot, linger activado; primer ciclo en verde (corrigio su propia deriva y completo INSTALACION.md y diseno/HASHES.md en el espejo BUP).
 - Metodologia documentada en AGENTS.md (principios OpenGitOps: declarativo, versionado, pull automatico, reconciliacion continua) + CI de GitHub como segunda red.
-- Autorizacion: orden directa de Andres («investiga como se hace con sistemas agenticos y automatiza los espejos», 2026-10-28).
+- Autorizacion: orden directa de Dirección («investiga como se hace con sistemas agenticos y automatiza los espejos», 2026-10-28).
 
 ## 00.02.03+sync — 2026-10-28 — Herramienta de sincronización de copias
 
 - `scripts/sincronizar_copias.py`: sincroniza producción y workspace desde el clon del repo (dry-run por defecto; copia solo lo rastreado por git, compara por SHA-256, no borra nada). Evita la deriva que dejó 37 archivos desincronizados en producción.
 - AGENTS.md y CONTRIBUTING.md documentan su uso en cada CAMBIO.
-- Autorizacion: orden directa de Andres («que mas te falta organizar ya que no tenia nada sincronizado», 2026-10-28).
+- Autorizacion: orden directa de Dirección («que mas te falta organizar ya que no tenia nada sincronizado», 2026-10-28).
 
 ## 00.02.03+github — 2026-10-28 — Proceso de interacción en GitHub mejorado
 
 - Plantillas de issues (propuesta CAMBIO estructurada, reporte de error, pregunta) y PR; `SECURITY.md` para reporte privado de vulnerabilidades.
 - CI real: `.github/workflows/critico-ci.yml` (bateria + freeze + guarda en cada push y PR); retirado el `08_critico-ci.yml` obsoleto (rutas v3.3).
 - Etiquetas de clasificacion y flujo de aceptacion documentado en CONTRIBUTING (comentario de cierre con CAMBIO id y SHA; registro en el archivo privado).
-- Autorizacion: orden directa de Andres («Que consideras que lo podamos mejorar mas ese proceso de interacion en github», 2026-10-28).
+- Autorizacion: orden directa de Dirección («Que consideras que lo podamos mejorar mas ese proceso de interacion en github», 2026-10-28).
 
 ## 00.02.03+contribucion — 2026-10-28 — CONTRIBUTING.md: cómo aportar desde cualquier plataforma
 
 - `CONTRIBUTING.md` nuevo: mapa de archivos (qué se actualiza dónde, congelado sí/no), flujo de propuesta CAMBIO («OK <8hex>»), ejemplo de sub-perfil y limites honestos.
 - `AGENTS.md`: seccion «Si quieres mejorar el Critico»; README: enlace a CONTRIBUTING.
-- Autorizacion: orden directa de Andres («que el agente de cualquier plataforma sepa donde se actualiza y como mejorar el Critico», 2026-10-28).
+- Autorizacion: orden directa de Dirección («que el agente de cualquier plataforma sepa donde se actualiza y como mejorar el Critico», 2026-10-28).
 
 ## 00.02.03+estructura — 2026-10-28 — Orientación para agentes y estructura del repo
 
@@ -233,33 +266,33 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 - `skills/critico/` actualizada a la versión de la entrega (cláusula de seguridad: «solo tras solicitud explícita del usuario» y autoría).
 - `LEEME.md` reescrito como puntero al README canónico; `README_PRODUCTO.md` con nota de documento histórico (sus rutas entrega/ y licencias/ viven en el archivo privado).
 - README: advertencia de instalar una sola variante y enlace a AGENTS.md.
-- Autorizacion: orden directa de Andres («revisar si cualquier agente no se pierda que todo este bien estructurado», 2026-10-28).
+- Autorizacion: orden directa de Dirección («revisar si cualquier agente no se pierda que todo este bien estructurado», 2026-10-28).
 
 ## 00.02.03+plataformas — 2026-10-28 — Variantes de skill para las 12 plataformas + universal
 
 - `plataformas/` incorpora las 13 variantes de la entrega skills-cli-ide-v1 (manifiesto SHA-256 3b0a0e3e…): opencode, claude-code, cursor, codex, cline, gemini-cli, github-copilot, kiro, openclaw, qwen-code, deepseek-harness, antigravity y universal; cada una con README (ruta exacta), LICENSE y AUTORIA.
 - README: tabla de plataformas con destinos de instalacion.
-- Autorizacion: orden directa de Andres («el dice skill para opencode pero debe mencionar a todos los que hicimos para cada plataforma», 2026-10-28).
+- Autorizacion: orden directa de Dirección («el dice skill para opencode pero debe mencionar a todos los que hicimos para cada plataforma», 2026-10-28).
 
 ## 00.02.03+readme — 2026-10-28 — README ampliado para la comunidad
 
 - Qué es (GATE B, objeciones falsables, steelman, veredicto, outcomes), requisitos (Python >=3.10), flujo GATE B en 6 pasos, CLI completo, dimensiones/perfiles, limites honestos y repos hermanos.
 - Correcciones: la tabla de estructura ya no lista `registros/` (fuera del repo publico) y la regla cita la frase canonica corregida «OK <8hex>» (sin «OK-escribir»).
-- Autorizacion: orden directa de Andres («Actualizar todas las documentaciones y repositorios y sincronizar o coordinar lo que consideres», 2026-10-28).
+- Autorizacion: orden directa de Dirección («Actualizar todas las documentaciones y repositorios y sincronizar o coordinar lo que consideres», 2026-10-28).
 
 ## 00.02.03+repo — 2026-10-28 — REPO-CRITICO-02: repositorio publicado a la comunidad
 
-- Kuvexta/Critico pasa a **publico** (decision de Andres): codigo MIT, documentacion CC BY-SA 4.0, etapa construccion 00.02.03 declarada como beta honesto.
+- Kuvexta/Critico pasa a **publico** (decision de Dirección): codigo MIT, documentacion CC BY-SA 4.0, etapa construccion 00.02.03 declarada como beta honesto.
 - Historia nueva sin `registros/` (borrar+recrear, patron del protocolo de cero reescritura); respaldo del historial privado conservado fuera del repositorio.
 - Correccion de textos obsoletos del README (02_FROZEN_v3.4, mapeo 3.4.0) y seccion «Comunidad».
 - Comandos slash para la comunidad: `commands/` con 14 alias — `/ojocritico` (principal), `/ojo-critico`, `/critico`, `/gateb`, `/premortem`, `/punto-ciego`, `/revision-critica`, `/devils-advocate`, `/challenge-review`, `/critical-eye`, `/steelman`, `/falsabilidad`, `/falsifiability` y `/argumento-de-acero` (la skill mantiene el id `critico`).
-- Autorizacion: orden directa de Andres (respuestas «Publico sin registros/» y «Si, como beta honesto», 2026-10-28).
+- Autorizacion: orden directa de Dirección (respuestas «Publico sin registros/» y «Si, como beta honesto», 2026-10-28).
 
 ## 00.02.03 — 2026-10-28 — CAMBIO-16: el freeze ancla el SHA-256 de evals/validators.py
 
 - `scripts/verify_freeze.py`: comprueba que `evals/validators.py` coincide con el SHA-256 congelado (26471259…, estado tras CAMBIO-15); el mensaje de exito pasa a «… · reglas locales congeladas · …». Cierra la leccion del CAMBIO-15: el freeze integral ahora cubre las reglas locales.
 - Origen: leccion CAMBIO-15. Propuesta: registros/propuestas/CAMBIO-16.json.
-- Autorizacion: orden directa de Andres (seleccion «CAMBIO-16 del Critico», 2026-10-28).
+- Autorizacion: orden directa de Dirección (seleccion «CAMBIO-16 del Critico», 2026-10-28).
 - Validacion: verify_freeze OK en las tres copias + caso de aceptacion (validators.py mutado → freeze exit 1 con la clave nueva; restaurado → exit 0) + bateria 99/0/1 (workspace y produccion) y 100/0/0 (repo).
 - Sin cambios en rubrica, config (config_hash intacto), esquemas ni critic_version (3.4.0).
 
@@ -267,7 +300,7 @@ se resolvió con la opción A (Dirección, 06/11, comentario en #3): no se aplic
 
 - `evals/validators.py`: la regex de active_dimensions pasa de 1..106 a 1..108 (los ids 109+ siguen rechazados con T1). CAMBIO-14 añadió las dimensiones 107/108 pero la regla local T1 no se actualizó; el mensaje T1 ya decía «entre 1 y 108».
 - Origen: seis GATE B espejo independientes (campaña del diseño multiplataforma BUP v1.18) documentaron el rechazo. Propuesta: registros/propuestas/CAMBIO-15.json (SHA-256 821904b8…).
-- Autorización: orden directa de Andrés («Realice lo que consideres», 2026-10-28).
+- Autorización: orden directa de Dirección («Realice lo que consideres», 2026-10-28).
 - Validación: batería 99/0/1 (workspace y producción) y 100/0/0 (repo) + verify_freeze OK v3.4.0 en las tres copias + caso de aceptación: triage con 107/108 valida exit 0 y con 109 se rechaza (T1).
 - Lección: el freeze integral cubre 8 esquemas + config + rúbrica, pero no las reglas locales de `evals/validators.py`; el desajuste 106/108 sobrevivió a CAMBIO-14 por esa vía. Candidato futuro: incluir el hash de `evals/validators.py` en el freeze.
 

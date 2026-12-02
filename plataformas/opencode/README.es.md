@@ -15,7 +15,7 @@ Paquete preparado, no instalado. Contiene el mismo método crítico en español 
 ## Instalación por el encargado del destino
 1. Verifica MANIFEST_SHA256.json de la distribución antes de extraer. Elige esta variante, no todas las variantes homónimas.
 2. En una ruta de proyecto/usuario autorizada, copia la carpeta **critico** completa conservando nombre y referencias relativas. Debe quedar critico/SKILL.md directamente, no critico/critico/SKILL.md. Si ya existe critico, revisa el conflicto antes de sobrescribir.
-3. Conserva LICENSE, AUTORIA.md y el registro de licencia pendiente junto a la distribución. No copies toda la entrega multiplataforma a un directorio de descubrimiento automático de skills.
+3. Conserva LICENSE, LICENSE-docs, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md y AUTORIA.md junto a la distribución. No copies toda la entrega multiplataforma a un directorio de descubrimiento automático de skills.
 4. Actualiza el descubrimiento según tu cliente, inspecciona los metadatos reconocidos y selecciona critico explícitamente con el artefacto a revisar.
 5. Ejecuta los escenarios de aceptación siguientes con permisos de escritura/comandos restringidos por el encargado. El empaquetador no realizó esas operaciones en clientes.
 
@@ -46,9 +46,12 @@ El contexto Kuvexta es opcional y nunca concede acceso al workspace.
 Las comprobaciones estáticas verifican estructura, preservación del método y límites declarados. No demuestran el comportamiento del modelo. Descubrimiento, invocación y solo lectura reales quedan pendientes por cliente/versión.
 
 ## Procedencia y licencias
-[LICENSE](LICENSE), [AUTORIA.md](AUTORIA.md) y [selección pendiente](licencias/DECISION_PENDIENTE.json) son copias exactas. No se elige otra licencia. Se distribuye la skill, no Python ni sus dependencias.
-
-AUTORIA.md conserva deliberadamente tres enlaces hacia documentación de licencias/traducción del producto completo. Esos destinos históricos y las rutas de textos de referencia del JSON de decisión pertenecen al paquete bilingüe completo y no se incluyen aquí. No son dependencias de ejecución de la skill. Consulta el paquete fuente antes de decidir sobre licencia/distribución:
+El código se distribuye bajo **Apache-2.0** ([LICENSE](LICENSE)) y la
+documentación bajo **CC BY 4.0** ([LICENSE-docs](LICENSE-docs)); se incluyen
+[NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md),
+[USO_RESPONSABLE.md](USO_RESPONSABLE.md) y [AUTORIA.md](AUTORIA.md). Se
+distribuye la skill, no Python ni sus dependencias. Las versiones ya publicadas
+conservan MIT y CC BY-SA 4.0; el cambio no es retroactivo.
 
 critico-bilingual-v1.zip
 
