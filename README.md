@@ -98,7 +98,7 @@ python3 scripts/outcome_runner.py metricas --bitacora bitacora.jsonl
   actualización del freeze.
 - Los registros no se editan: una corrección es una **adenda** que referencia
   el original por hash.
-- Los borrados los ejecuta el **responsable designado por Dirección** (encargado de la dirección o responsable del proceso; perfil inicial: Andrés), por ítem, con hash y acta.
+- Los borrados los ejecuta el **responsable designado por Dirección** (encargado de la dirección o responsable del proceso; perfil inicial: la Dirección), por ítem, con hash y acta.
 - Batería actual del repo: **100/100** · suite de **166 tests**:
   materializada (166/166) con ratchet en CI (`docs/SUITE_BASELINE`).
 

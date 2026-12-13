@@ -32,7 +32,7 @@ def test_03_stack_no_mapeado_pide_clarificacion():
 def test_04_stack_3_eliminado_y_stack_no_mapeado_pide_clarificacion():
     """CAMBIO INTENCIONAL DE CONTRATO — NO es un ajuste para que el test pase.
 
-    Aprobado por Dirección (Andrés): MD-4, GATE C concedido, BZ-20261030-094,
+    Aprobado por Dirección: MD-4, GATE C concedido, BZ-20261030-094,
     con las condiciones fijadas el 2026-10-30: (1) este cambio se documenta
     como intencional con su motivo y su diff exacto; (2) la suite debe quedar
     153/153 calculada; (3) commit solo local; (4) verificación de segundo
