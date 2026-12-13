@@ -17,7 +17,6 @@ import pytest
 
 BASE = Path(__file__).resolve().parents[1]
 SCRIPTS = ("scripts/verificar_release.py", "scripts/verify_freeze.py")
-CRLF_A_PROPOSITO = "licencias/DECISION_PENDIENTE.json"
 
 
 def _run(cwd: Path, script: str) -> tuple[int, str]:
@@ -44,11 +43,15 @@ def test_01_checkout_crlf_mantiene_lf_en_archivos_con_hash(clon_crlf):
         assert b"\r\n" not in (clon_crlf / rel).read_bytes(), rel
 
 
-def test_02_crlf_a_proposito_se_conserva_byte_a_byte(clon_crlf):
-    original = subprocess.run(["git", "show", f"HEAD:{CRLF_A_PROPOSITO}"], cwd=BASE, capture_output=True,
-                              check=True).stdout
-    assert b"\r\n" in original
-    assert (clon_crlf / CRLF_A_PROPOSITO).read_bytes() == original
+def test_02_gitattributes_sin_catalogo_de_licencia_pendiente():
+    """La decisión propietaria retiró el catálogo no activado. .gitattributes
+    no conserva pins de licencias/ ni de docs/en/licensing/."""
+    attrs = (BASE / ".gitattributes").read_text(encoding="utf-8")
+    assert "licencias/" not in attrs
+    assert "docs/en/licensing/" not in attrs
+    license_text = (BASE / "LICENSE").read_text(encoding="utf-8")
+    assert "Apache License" not in license_text
+    assert "LicenseRef-Kuvexta-Proprietary" in license_text
 
 
 @pytest.mark.parametrize("script", SCRIPTS)

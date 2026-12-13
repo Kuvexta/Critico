@@ -4,7 +4,12 @@
 
 **Project author: KUVEXTA GROUP.** See [AUTHORSHIP.md](AUTHORSHIP.md).
 
-Documentation update of 2026-10-27: the [license catalogue](licensing/README.md) contains reference texts, comparisons and drafts for a later decision. **No new alternative is active.** The existing abbreviated LICENSE declaration is preserved and requires review before distribution.
+> **License of this tree (Dirección's decision of 2026-12-13):** proprietary,
+> `LicenseRef-Kuvexta-Proprietary` ([`LICENSE`](../../LICENSE)). The next
+> paragraph describes 2026-10-27, when selection was still pending. It does
+> not relicense tag `v01.01.00`.
+
+Documentation update of 2026-10-27: the license catalogue then contained reference texts, comparisons and drafts for a later decision. **No new alternative was active on that date.** The abbreviated LICENSE declaration of that date was preserved pending review before distribution.
 
 The preceding package is `entrega/licencias-v1/critico-con-opciones-licencia-v1.zip`; its manifest is `entrega/licencias-v1/MANIFIESTO_SHA256.json`. The closure-v1 manifests and results are historical evidence for the code tested then. In that ZIP, original reports remain under `entrega/` and the license-update report under `entrega/licencias-v1/`. Its checks were documentary and integrity checks, not a rerun of the suite.
 

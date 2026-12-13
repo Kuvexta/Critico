@@ -2,6 +2,14 @@
 
 [Spanish source](../../CHANGELOG.md). Translation dated 2026-10-27.
 
+## Unreleased — proprietary license (2026-12-13)
+
+Dirección's decision of 2026-12-13: this tree uses a proprietary license
+(`LicenseRef-Kuvexta-Proprietary`, classification Other). It is not Apache-2.0.
+Nothing is published to PyPI. Tag `v01.01.00` and earlier releases keep the
+terms they stated then. CAMBIO-17 (frozen `E-3` wording) is not part of this
+change. `critic_version` stays `3.6.0`. See the Spanish source for the file list.
+
 > Organized by date. System v3.3.0 frozen; manual document v1.0.0; universal design v1.1.0.
 
 ## 01.01.00 — unreleased (tag pending Dirección's literal) — CRITICO-SKILL-02
