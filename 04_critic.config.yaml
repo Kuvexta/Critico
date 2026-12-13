@@ -2,7 +2,7 @@
 # critic.config.yaml — Crítico v3.6.0 (M1 ángulo 15 · M2 Pre-Report Gate · M3 scorecard)
 # ============================================================
 critic_version: 3.6.0
-config_hash: "9aabf3a9b34f3b757478d1c73ba312229241dc02760ce77c5530c0a62d9a7406"
+config_hash: "4e868a3cab40b103539cc13c12e4997d057d236d31e58ccb16264036e7ab433a"
 frozen: true
 # --- Guardrails de ejecución ---
 execution:
@@ -280,6 +280,12 @@ integration:
       - author_and_reviewer
       - reviewer_and_verifier
     audit_field: "provenance.model_version"
+# Registro de herramientas del Crítico de respaldo. Las filas viven en
+# kuvexta-archivo-operativo (PD-FAMILIA-RESPALDO-02); este archivo no las copia.
+registro_respaldo:
+  documento: PD-FAMILIA-RESPALDO-02
+  repositorio: kuvexta-archivo-operativo
+  ruta: plantillas/reglas/PD_FAMILIA_RESPALDO_02_20261209.md
 # --- Flags (potenciadores, OFF por defecto) ---
 flags:
   critic.llm_teach_check:       { enabled: false, condition: "API de modelos disponible" }
@@ -288,6 +294,7 @@ flags:
   critic.debate_mode:           { enabled: false, condition: "Defender disponible" }
   critic.adversarial_reviewer:  { enabled: false, condition: "segundo modelo/prompt" }
   critic.trajectory_audit:      { enabled: false, condition: "trazas capturadas" }
+  critic.command_registry_audit: { enabled: false, condition: "lista de comandos de la instrucción de la sesión" }
   critic.golden_set:            { enabled: false, condition: "golden dataset definido" }
   critic.red_team_mode:         { enabled: false, condition: "superficie de seguridad" }
   critic.cost_estimator:        { enabled: false, condition: "modelo de coste conocido" }

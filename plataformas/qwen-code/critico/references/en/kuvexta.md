@@ -19,7 +19,7 @@ Risk sets the level of control: reversible work on a branch, pilot or PR = free 
 | Level | Who | Counts as a gate | Output |
 |---|---|---|---|
 | **AUTOCONTROL** | The author, in their own session, with the skill | **No** | Improves the delivery before review is requested |
-| **INDEPENDIENTE** | A reviewer from another model family, without the author's session, context or memory, and without reading their self-review | Yes (GATE B) | Verdict bound to the exact `artifact_binding` |
+| **INDEPENDIENTE** | A reviewer from another model family, without the author's session, context or memory, and without reading their self-review. The backup Critic is any tool whose eligible row in `PD-FAMILIA-RESPALDO-02` admits the role; its laboratory differs from the Author, the Tester and the other reviewers of the same PR | Yes (GATE B) | Verdict bound to the exact `artifact_binding` |
 
 **Separation:** nobody reviews what they designed or runs the gate they designed. Independence is demonstrated with the card in [method.md](method.md) §0, not declared.
 

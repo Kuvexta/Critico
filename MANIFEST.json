@@ -21,15 +21,15 @@
   "files": [
     {
       "path": "04_critic.config.yaml",
-      "sha256": "0d9871215bf057c96876d10952edb9250e552bc4b9151fd6dee2f861262710a5"
+      "sha256": "f55373b0fcf2999d380cff8407db914832c46f6560ed9e8b54cd042a420dd8ee"
     },
     {
       "path": "plataformas/antigravity/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/antigravity/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/antigravity/critico/references/en/integrations.md",
@@ -37,19 +37,19 @@
     },
     {
       "path": "plataformas/antigravity/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/antigravity/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/antigravity/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/antigravity/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/antigravity/critico/references/integraciones.md",
@@ -57,19 +57,19 @@
     },
     {
       "path": "plataformas/antigravity/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/antigravity/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/claude-code/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/claude-code/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/claude-code/critico/references/en/integrations.md",
@@ -77,19 +77,19 @@
     },
     {
       "path": "plataformas/claude-code/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/claude-code/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/claude-code/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/claude-code/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/claude-code/critico/references/integraciones.md",
@@ -97,19 +97,19 @@
     },
     {
       "path": "plataformas/claude-code/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/claude-code/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/cline/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/cline/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/cline/critico/references/en/integrations.md",
@@ -117,19 +117,19 @@
     },
     {
       "path": "plataformas/cline/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/cline/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/cline/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/cline/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/cline/critico/references/integraciones.md",
@@ -137,19 +137,19 @@
     },
     {
       "path": "plataformas/cline/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/cline/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/codex/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/codex/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/codex/critico/agents/openai.yaml",
@@ -161,19 +161,19 @@
     },
     {
       "path": "plataformas/codex/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/codex/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/codex/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/codex/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/codex/critico/references/integraciones.md",
@@ -181,19 +181,19 @@
     },
     {
       "path": "plataformas/codex/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/codex/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/cursor/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/cursor/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/cursor/critico/references/en/integrations.md",
@@ -201,19 +201,19 @@
     },
     {
       "path": "plataformas/cursor/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/cursor/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/cursor/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/cursor/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/cursor/critico/references/integraciones.md",
@@ -221,19 +221,19 @@
     },
     {
       "path": "plataformas/cursor/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/cursor/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/deepseek-harness/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/deepseek-harness/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/en/integrations.md",
@@ -241,19 +241,19 @@
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/integraciones.md",
@@ -261,19 +261,19 @@
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/deepseek-harness/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/gemini-cli/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/gemini-cli/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/en/integrations.md",
@@ -281,19 +281,19 @@
     },
     {
       "path": "plataformas/gemini-cli/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/integraciones.md",
@@ -301,19 +301,19 @@
     },
     {
       "path": "plataformas/gemini-cli/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/gemini-cli/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/github-copilot/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/github-copilot/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/github-copilot/critico/references/en/integrations.md",
@@ -321,19 +321,19 @@
     },
     {
       "path": "plataformas/github-copilot/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/github-copilot/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/github-copilot/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/github-copilot/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/github-copilot/critico/references/integraciones.md",
@@ -341,19 +341,19 @@
     },
     {
       "path": "plataformas/github-copilot/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/github-copilot/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/kiro/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/kiro/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/kiro/critico/references/en/integrations.md",
@@ -361,19 +361,19 @@
     },
     {
       "path": "plataformas/kiro/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/kiro/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/kiro/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/kiro/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/kiro/critico/references/integraciones.md",
@@ -381,19 +381,19 @@
     },
     {
       "path": "plataformas/kiro/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/kiro/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/openclaw/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/openclaw/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/openclaw/critico/references/en/integrations.md",
@@ -401,19 +401,19 @@
     },
     {
       "path": "plataformas/openclaw/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/openclaw/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/openclaw/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/openclaw/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/openclaw/critico/references/integraciones.md",
@@ -421,19 +421,19 @@
     },
     {
       "path": "plataformas/openclaw/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/openclaw/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/opencode/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/opencode/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/opencode/critico/references/en/integrations.md",
@@ -441,19 +441,19 @@
     },
     {
       "path": "plataformas/opencode/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/opencode/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/opencode/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/opencode/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/opencode/critico/references/integraciones.md",
@@ -461,19 +461,19 @@
     },
     {
       "path": "plataformas/opencode/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/opencode/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/qwen-code/critico/SKILL.es.md",
-      "sha256": "8cc4af81e459c2bee399240a38b042721b8ad58fa052d414142a2ac62f503db2"
+      "sha256": "866ae0ce40b0cb5b0b7ce206498edbd375a6b00e7ff4e8b3d9e9ec0d77aa3f7b"
     },
     {
       "path": "plataformas/qwen-code/critico/SKILL.md",
-      "sha256": "63c246e6f68d26b447b8fc1227721cce4256d0d50828ab0d7683d88a191a484e"
+      "sha256": "baacd8acbc53d04451c3d53f00f2ca6b5525cf324a0587b9d1a93263694ba150"
     },
     {
       "path": "plataformas/qwen-code/critico/references/en/integrations.md",
@@ -481,19 +481,19 @@
     },
     {
       "path": "plataformas/qwen-code/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/qwen-code/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/qwen-code/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/qwen-code/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/qwen-code/critico/references/integraciones.md",
@@ -501,19 +501,19 @@
     },
     {
       "path": "plataformas/qwen-code/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/qwen-code/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "plataformas/universal/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "plataformas/universal/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "plataformas/universal/critico/references/en/integrations.md",
@@ -521,19 +521,19 @@
     },
     {
       "path": "plataformas/universal/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "plataformas/universal/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "plataformas/universal/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "plataformas/universal/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "plataformas/universal/critico/references/integraciones.md",
@@ -541,11 +541,11 @@
     },
     {
       "path": "plataformas/universal/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "plataformas/universal/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     },
     {
       "path": "prompts/critic_system.en.md",
@@ -557,11 +557,11 @@
     },
     {
       "path": "skills/critico/SKILL.es.md",
-      "sha256": "4149d35bb76043e6e947d2fd359d6174fb5bf9e184be78878e191aac4c7aedab"
+      "sha256": "141bf24145070cdcc692ecbc099ac14dc8b6c87fb68bf3626795c8df2ffcd838"
     },
     {
       "path": "skills/critico/SKILL.md",
-      "sha256": "8e16ad630600fc82e170ffcbc6944dbd26763e34a86801d9b384f7f9e3317bae"
+      "sha256": "1451a79a681475990ae2d247c25506950be929287cab8475f649f01fd90fdc98"
     },
     {
       "path": "skills/critico/agents/openai.yaml",
@@ -573,19 +573,19 @@
     },
     {
       "path": "skills/critico/references/en/kuvexta.md",
-      "sha256": "4a36dbba4adb76894024bdf304721782a3d78a4494ce957a04c2429237cc44ad"
+      "sha256": "8e47a3616d4d9847b3f40fbf4a051d7920bddbec49b63e0309c4404ce8e8f5b6"
     },
     {
       "path": "skills/critico/references/en/method.md",
-      "sha256": "16e18ed7b0dfaaf6a5431f8ae700e716e839862e831f02c80b7ea008329d2f15"
+      "sha256": "93fde977a18a018bf180f0b6d642822c73d3442c4cc656793c678587c79cff34"
     },
     {
       "path": "skills/critico/references/en/output-format.md",
-      "sha256": "1c79c042f244389b9559823546a87bbd89d4490d1da61d43a15f1d2a47fb0b31"
+      "sha256": "5c29841114136a5e8d426fe5fadc434c679f41e90b2d9a30364b573d72640553"
     },
     {
       "path": "skills/critico/references/formato-salida.md",
-      "sha256": "3b4f1ab1ed40118bf189546b802e59839f7c53d8d084367e70b09088e49ca564"
+      "sha256": "0a141fd798c5dd0127e32bdc8c50a7a884eb528f48184c7aa7fe44b07e1568aa"
     },
     {
       "path": "skills/critico/references/integraciones.md",
@@ -593,12 +593,12 @@
     },
     {
       "path": "skills/critico/references/kuvexta.md",
-      "sha256": "0072c1937ff5de5289d5a590df95debb61bbd22174128574c50ca7704915edb0"
+      "sha256": "36a9a2f1fa6b1bb6a1ae8d286de2631e13c363440d93cc077c678e9713a2eff8"
     },
     {
       "path": "skills/critico/references/metodo.md",
-      "sha256": "cee35c90d5e4124d3214c99802957913ca31220ed6d5b6bb39f0fd1248bf1f9c"
+      "sha256": "faeefcdcc91893c77bf2c8caeb5ff4d2f3946e401758b261f18520dae150a1a3"
     }
   ],
-  "aggregate_sha256": "f1901ce92b8273f487bc6a080c6c73feb25971244b18c6a8710d54738be5b660"
+  "aggregate_sha256": "d8f3f061582cd23b750d15eca3c7c8543941f1eddabfbe966c2864b04e70ae7d"
 }

@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## Sin release — registro del Crítico de respaldo (13/12/2026)
+
+- `04_critic.config.yaml`: puntero `registro_respaldo` al documento `PD-FAMILIA-RESPALDO-02` en kuvexta-archivo-operativo (ruta `plantillas/reglas/PD_FAMILIA_RESPALDO_02_20261209.md`, sin copiar filas) y flag `critic.command_registry_audit` con `enabled: false`. `config_hash` recalculado. `critic_version` sigue en `3.6.0`.
+- `evals/registro_respaldo.py`: lee ese registro y aplica a cualquier herramienta el laboratorio distinto del Autor, del Tester y de los demás revisores del mismo PR, el rechazo de mini y Flash, la plataforma requerida y los límites de la instrucción. La auditoría de comandos solo corre con el flag encendido.
+- Skill (`metodo`, `formato-salida`, `kuvexta`, `SKILL`, es/en) y variantes regeneradas. `plataformas/gemini-cli` sigue como paquete de instalación.
+- Autorización: «OK Critico», 13/12/2026 17:46 COT.
+- Tests: `test_registro_respaldo` (214 → 223; `docs/SUITE_BASELINE` 214 → 223).
+
 ## Sin release — licencia propietaria (13/12/2026)
 
 Decisión de Dirección del 13/12/2026: este árbol usa licencia propietaria
