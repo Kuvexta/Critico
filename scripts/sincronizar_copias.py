@@ -9,7 +9,7 @@ Uso en esta estación:
   PYTHONDONTWRITEBYTECODE=1 python3 -B /home/holding/kuvexta/ecosistema/herramientas/sincronizar_copias.py [--pull] [--aplicar] [--bup]
 
 (Se conserva este puntero para no borrar archivos: los borrados los hace
-Andrés por ítem con hash y acta.)
+la Dirección por ítem con hash y acta.)
 """
 import sys
 

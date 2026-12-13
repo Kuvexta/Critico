@@ -2,7 +2,7 @@
 
 El Crítico acepta mejoras de la comunidad, pero **no recibe cambios directos**:
 toda mejora llega como una **propuesta numerada** (CAMBIO) que decide
-**Andrés** (raíz de autorización) con la frase canónica **«OK <8hex>»**. Este
+**La Dirección** (raíz de autorización) con la frase canónica **«OK <8hex>»**. Este
 documento explica qué vive dónde, qué está congelado y cómo se presenta una
 propuesta.
 
@@ -34,7 +34,7 @@ freeze (`scripts/verify_freeze.py` debe quedar en verde).
    Plantilla de referencia: los CAMBIOs citados en el `CHANGELOG.md`.
 2. **Ábrela como issue** en este repositorio (o PR con la propuesta y los
    diffs propuestos, sin aplicarlos al congelado por tu cuenta).
-3. **Andrés decide**: con la frase «OK <8hex>» (hash de la propuesta). Sin
+3. **La Dirección decide**: con la frase «OK <8hex>» (hash de la propuesta). Sin
    esa frase, la propuesta no se aplica.
 4. Tras la autorización, la aplicación incluye: cambios + batería
    (`PYTHONDONTWRITEBYTECODE=1 python3 -B probar_todo.py`) + freeze +
@@ -72,7 +72,7 @@ Propuesta `CAMBIO-NN` que declara:
   viven en un archivo privado: no los reproduzcas ni los inventes.
 - **Nada se simula**: una capacidad añadida se declara; «validado» exige
   evidencia con atestación.
-- Las **decisiones** (aplicar, rechazar, revertir) son siempre de Andrés.
+- Las **decisiones** (aplicar, rechazar, revertir) son siempre de la Dirección.
 - El release definitivo `01.00.00` espera a que el Banco Universal de Pruebas
   (BUP, https://github.com/Kuvexta/BUP) esté listo y la suite histórica de
   153 tests pase.

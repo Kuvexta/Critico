@@ -11,7 +11,7 @@ propia metodología), **no la publiques en un issue público**:
 
 1. Usa el mecanismo privado de GitHub: **Security → Advisories → Report a
    vulnerability** en este repositorio, o
-2. Contacta al mantenedor (Andrés, KUVEXTA GROUP) por un canal privado.
+2. Contacta al mantenedor (la Dirección, KUVEXTA GROUP) por un canal privado.
 
 ## Qué incluir
 
