@@ -66,6 +66,14 @@ Propuesta `CAMBIO-NN` que declara:
    las copias de trabajo; `CHANGELOG.md`, `docs/HASHES.md` y `VERSION` quedan
    actualizados.
 
+## Licencia de las propuestas
+
+Este árbol es propiedad de Kuvexta bajo `LicenseRef-Kuvexta-Proprietary`
+(`LICENSE`). Una propuesta o un pull request **no** licencia el proyecto bajo
+Apache-2.0, MIT, CC BY 4.0 ni CC BY-SA 4.0, y no usa DCO 1.1: ese certificado
+da por hecho una licencia de código abierto. La Dirección acepta o rechaza
+cada CAMBIO; aceptarlo no convierte el repositorio en código abierto.
+
 ## Límites honestos de una contribución
 
 - Los **registros de gobernanza** (propuestas históricas, actas, entregas)

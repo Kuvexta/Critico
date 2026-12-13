@@ -1,13 +1,24 @@
 # Autoría de El Crítico
 
-**Autor del proyecto: KUVEXTA GROUP**
+**Autor del proyecto: Kuvexta**
 
-Declaración incorporada por instrucción de Andrés el 27/10/2026, en el lote AUTORIA-LICENCIAS-01.
+Esta identificación corresponde al proyecto El Crítico. No atribuye a Kuvexta
+la autoría de Python, sus dependencias, los textos estándar de licencias de
+terceros ni otros materiales ajenos. Esos materiales conservan sus propios
+avisos, recogidos en [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-Esta identificación corresponde al proyecto El Crítico. No atribuye a KUVEXTA GROUP la autoría de Python, sus dependencias, los textos estándar de licencias o materiales de terceros. Sus avisos se conservan en [licencias/TERCEROS.md](licencias/TERCEROS.md) y en los textos de referencia.
+El copyright de este árbol se atribuye a **The Kuvexta Authors** (ver
+[`NOTICE`](NOTICE) y [`AUTHORS`](AUTHORS)).
 
-La atribución no selecciona una licencia nueva ni sustituye la comprobación de titularidad, aportes y facultad de licenciar antes de una distribución. El régimen declarado anteriormente se describe en LICENSE; las opciones futuras y su estado están en [licencias/README.md](licencias/README.md).
+Este árbol se distribuye bajo la licencia propietaria
+**`LicenseRef-Kuvexta-Proprietary`** ([`LICENSE`](LICENSE)). No es Apache-2.0,
+MIT, CC BY 4.0 ni CC BY-SA 4.0. El tag `v01.01.00` y los releases anteriores
+conservan los términos que declaraban entonces. La guía de uso es
+[`USO_RESPONSABLE.md`](USO_RESPONSABLE.md) y no amplía la licencia.
 
-No se concede por este documento autorización de uso de marcas, logotipos, representación o aval de KUVEXTA GROUP. Los permisos sobre el software deben determinarse por la licencia aplicable, no por el nombre del autor.
+Este documento no concede permiso para usar marcas, logotipos, representación o
+aval de Kuvexta. Los permisos sobre el software se determinan por la licencia
+aplicable, no por el nombre del autor.
 
-[English translation](docs/en/AUTHORSHIP.md). Traducción del 27/10/2026; no cambia la autoría ni los permisos.
+English translation, in the full repository:
+<https://github.com/Kuvexta/Critico/blob/main/docs/en/AUTHORSHIP.md>.

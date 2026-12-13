@@ -3,11 +3,6 @@
 # mismo en cualquier checkout, también en Windows con core.autocrlf=true.
 * text=auto eol=lf
 
-# Versionados con CRLF a propósito: se conservan byte a byte (sin conversión).
-licencias/DECISION_PENDIENTE.json -text
-plataformas/*/licencias/DECISION_PENDIENTE.json -text
-docs/en/licensing/THIRD_PARTY_NOTICES.md -text
-
 # Binarios
 *.zip binary
 *.png binary

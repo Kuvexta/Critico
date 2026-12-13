@@ -1,18 +1,97 @@
-# Licencia del producto Crítico
+# Licencia propietaria de Kuvexta — El Crítico
 
-- **Documentación** (todos los .md): Creative Commons BY-SA 4.0
-  (atribución + compartir igual). https://creativecommons.org/licenses/by-sa/4.0/
-- **Código** (critico_cli.py, scripts/, evals/, 06_migration/, probar_todo.py): MIT
-  Copyright (c) 2026 — se concede uso, copia y modificación sin garantía.
+Copyright (c) 2026 Kuvexta. Todos los derechos reservados.
 
-Uso responsable (ver README_PRODUCTO.md): los perfiles de seguridad, forense,
-ingeniería inversa y afines son herramientas de análisis DEFENSIVO. No se autoriza
-su uso para actividades ilícitas o que violen la ley aplicable (dimensión 75).
+Identificador: LicenseRef-Kuvexta-Proprietary.
+Clasificación: Other / Proprietary. No es una licencia aprobada por la OSI.
+No es Apache-2.0, MIT, CC BY 4.0 ni CC BY-SA 4.0.
+
+Esta obra —código, documentación, esquemas, configuración, prompts, skills
+y los demás archivos de este árbol, salvo los materiales de terceros
+identificados en THIRD_PARTY_NOTICES.md— es propiedad de Kuvexta.
+
+Este archivo no concede licencia para usar, copiar, modificar, fusionar,
+publicar, distribuir, sublicenciar ni vender la obra, ni para ponerla a
+disposición del público. Cualquier uso distinto de leer este repositorio
+para solicitar una licencia aparte exige un contrato escrito con Kuvexta.
+
+## Versiones ya publicadas
+
+El tag `v01.01.00` y los releases anteriores conservan los términos que
+declaraban entonces: declaración abreviada MIT para el código que esa
+declaración listaba, y CC BY-SA 4.0 para los documentos .md. Este archivo
+no revoca esas concesiones y no relicencia el historial. La licencia
+propietaria aplica a este árbol desde la decisión de Dirección del
+13/12/2026.
+
+## Terceros
+
+Los componentes de terceros siguen bajo sus propias licencias. Véase
+THIRD_PARTY_NOTICES.md. Esta licencia no recorta lo que esas licencias ya
+permiten y no transfiere derechos de terceros.
+
+## Uso responsable
+
+Los perfiles de seguridad, forense, ingeniería inversa y afines son
+herramientas de análisis defensivo. Este archivo no autoriza actividades
+ilícitas ni el uso contrario a la ley aplicable (dimensión 75). El detalle
+está en USO_RESPONSABLE.md y no amplía los permisos de esta licencia.
+
+## Marcas
+
+El nombre Kuvexta y sus signos distintivos no quedan licenciados por este
+archivo.
+
+## Garantía
+
+La obra se ofrece tal cual, sin garantía. Nada de lo anterior limita
+responsabilidades que la ley aplicable no permita limitar.
 
 ---
-Autor del proyecto: KUVEXTA GROUP.
-Atribución incorporada el 27/10/2026 por instrucción de Andrés.
-Esta atribución no modifica las concesiones ni restricciones del texto anterior.
-Las alternativas de licencias/ son referencias o borradores NO ACTIVADOS; su
-inclusión no cambia la licencia aplicable. Ver AUTORIA.md y licencias/README.md.
-Se conservan la autoría y los términos propios de materiales de terceros.
+
+# Kuvexta proprietary license — El Crítico
+
+Copyright (c) 2026 Kuvexta. All rights reserved.
+
+Identifier: LicenseRef-Kuvexta-Proprietary.
+Classification: Other / Proprietary. This is not an OSI-approved license.
+It is not Apache-2.0, MIT, CC BY 4.0, or CC BY-SA 4.0.
+
+This work — code, documentation, schemas, configuration, prompts, skills,
+and the other files in this tree, except third-party material identified
+in THIRD_PARTY_NOTICES.md — is the property of Kuvexta.
+
+This file does not grant a license to use, copy, modify, merge, publish,
+distribute, sublicense, or sell the work, or to make it available to the
+public. Any use other than reading this repository in order to request a
+separate license requires a written contract with Kuvexta.
+
+## Previously published versions
+
+Tag `v01.01.00` and earlier releases keep the terms they stated at the
+time: an abbreviated MIT declaration for the code that declaration listed,
+and CC BY-SA 4.0 for .md documents. This file does not revoke those grants
+and does not relicense history. The proprietary license applies to this
+tree from Dirección's decision of 2026-12-13.
+
+## Third parties
+
+Third-party components remain under their own licenses. See
+THIRD_PARTY_NOTICES.md. This license does not narrow what those licenses
+already allow and does not transfer third-party rights.
+
+## Responsible use
+
+Security, forensic, reverse-engineering, and related profiles are
+defensive analysis tools. This file does not authorize unlawful activity
+(rubric dimension 75). USO_RESPONSABLE.md states the detail and does not
+enlarge the permissions in this license.
+
+## Trademarks
+
+The name Kuvexta and its marks are not licensed by this file.
+
+## Warranty
+
+The work is provided as is, without warranty. Nothing above limits
+liability that applicable law does not allow to be limited.

@@ -9,7 +9,7 @@ Date / Fecha: 2026-10-27. Author / Autor: **KUVEXTA GROUP**.
 - [English schema guide](en/SCHEMA_GUIDE.md) · [Guía de esquemas](es/SCHEMA_GUIDE.md)
 - [English skill](../skills/critico/SKILL.md) · [Skill en español](../skills/critico/SKILL.es.md)
 - [English Kuvexta prompt](../prompts/critic_system.en.md) · [Prompt en español](../prompts/critico_system.md)
-- [English license catalogue](en/licensing/README.md) · [Catálogo original](../licencias/README.md)
+- [Proprietary license](../LICENSE) · [Third-party notices](../THIRD_PARTY_NOTICES.md) · [Responsible use](../USO_RESPONSABLE.md)
 - [API compatibility](API_COMPATIBILITY.md) · [Source/translation registry](TRANSLATION_STATUS.json)
 
 ## Presentation language / Idioma de presentación
@@ -37,6 +37,6 @@ Las implementaciones inglesas conservan alias y argumentos heredados; los fixtur
 
 ## Translation authority / Autoridad de la traducción
 
-The Spanish source documents remain the normative design references. English documents are translations dated 2026-10-27, identified with source and translation hashes. Historical counts, gates and plans remain historical; they do not certify current coverage. Original legal reference texts and third-party notices are unchanged. No future license has been activated.
+The Spanish source documents remain the normative design references. English documents are translations dated 2026-10-27, identified with source and translation hashes. Historical counts, gates and plans remain historical; they do not certify current coverage. Third-party notices stay under their own licenses. On 2026-12-13 Dirección selected a proprietary license for this tree (`LicenseRef-Kuvexta-Proprietary`); that decision does not relicense tag `v01.01.00`.
 
-Los originales españoles siguen como referencia normativa de diseño. Las traducciones se identifican con hashes. Las cifras históricas no acreditan cobertura actual. No se cambia ningún texto legal original ni se activa una licencia futura.
+Los originales españoles siguen como referencia normativa de diseño. Las traducciones se identifican con hashes. Las cifras históricas no acreditan cobertura actual. Los avisos de terceros conservan su licencia. El 13/12/2026 la Dirección eligió licencia propietaria para este árbol (`LicenseRef-Kuvexta-Proprietary`); esa decisión no relicencia el tag `v01.01.00`.

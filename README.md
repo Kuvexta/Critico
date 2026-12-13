@@ -122,7 +122,10 @@ archivo privado retirados del repo público (inventario en Kuvexta/Ecosistema).
 
 - **Etapa: definitivo (`01`)** — release 01.00.00 CORTADO (2026-10-29); lo no demostrado se sigue
   declarando como pendiente.
-- **Licencia:** código MIT · documentación CC BY-SA 4.0 (ver `LICENSE`).
+- **Licencia de este árbol:** propietaria, `LicenseRef-Kuvexta-Proprietary`
+  (`LICENSE`). No es Apache-2.0, MIT ni CC BY 4.0. El tag `v01.01.00` y los
+  releases anteriores conservan los términos que declaraban entonces. No se
+  publica en PyPI. Metadatos de empaquetado, sin subida: `pyproject.toml`.
 - **Skill para OpenCode (distribución principal):** copiar `skills/critico/` a
   `~/.config/opencode/skills/critico/` (Linux/macOS) o
   `%USERPROFILE%\.config\opencode\skills\critico` (Windows).

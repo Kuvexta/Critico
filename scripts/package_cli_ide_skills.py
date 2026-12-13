@@ -203,8 +203,10 @@ REFERENCES = (
     "references/en/method.md", "references/en/kuvexta.md", "references/en/output-format.md",
     "references/integraciones.md", "references/en/integrations.md",
 )
-LEGAL = ("LICENSE", "AUTORIA.md", "licencias/DECISION_PENDIENTE.json")
-ORIGINAL_REFERENCE_LINKS = ("licencias/TERCEROS.md", "licencias/README.md", "docs/en/AUTHORSHIP.md")
+LEGAL = (
+    "LICENSE", "NOTICE", "THIRD_PARTY_NOTICES.md", "USO_RESPONSABLE.md",
+    "AUTORIA.md", "AUTHORS",
+)
 EXPLICIT_EN = "Use this skill only after an explicit user request for critical review. Automatic discovery or loading alone is not an assignment."
 EXPLICIT_ES = "Usa esta skill solo después de una solicitud explícita del usuario de revisión crítica. El descubrimiento o la carga automática no constituyen un encargo."
 
@@ -375,7 +377,7 @@ This package is prepared, not installed. It provides the same critical-review me
 ## Installation by the destination maintainer
 1. Verify the distribution's MANIFEST_SHA256.json before unpacking. Choose this variant, not every variant with the same name.
 2. In an authorized project/user location, copy the whole **critico** folder, preserving its name and relative references. The destination must contain critico/SKILL.md directly, not critico/critico/SKILL.md. Do not overwrite an existing critico: review that conflict first.
-3. Retain LICENSE, AUTORIA.md and the pending-license record with the distribution. Do not copy the entire multi-platform delivery into a directory that automatically discovers skills.
+3. Retain LICENSE, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md, AUTORIA.md and AUTHORS with the distribution. Do not copy the entire multi-platform delivery into a directory that automatically discovers skills.
 4. Refresh discovery as your host requires, inspect the recognized metadata and select critico explicitly with the artifact to review.
 5. Run the acceptance scenarios below with host write/command permissions restricted by the maintainer. None of those host operations were performed by this packager.
 
@@ -403,7 +405,7 @@ Paquete preparado, no instalado. Contiene el mismo método crítico en español 
 ## Instalación por el encargado del destino
 1. Verifica MANIFEST_SHA256.json de la distribución antes de extraer. Elige esta variante, no todas las variantes homónimas.
 2. En una ruta de proyecto/usuario autorizada, copia la carpeta **critico** completa conservando nombre y referencias relativas. Debe quedar critico/SKILL.md directamente, no critico/critico/SKILL.md. Si ya existe critico, revisa el conflicto antes de sobrescribir.
-3. Conserva LICENSE, AUTORIA.md y el registro de licencia pendiente junto a la distribución. No copies toda la entrega multiplataforma a un directorio de descubrimiento automático de skills.
+3. Conserva LICENSE, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md, AUTORIA.md y AUTHORS junto a la distribución. No copies toda la entrega multiplataforma a un directorio de descubrimiento automático de skills.
 4. Actualiza el descubrimiento según tu cliente, inspecciona los metadatos reconocidos y selecciona critico explícitamente con el artefacto a revisar.
 5. Ejecuta los escenarios de aceptación siguientes con permisos de escritura/comandos restringidos por el encargado. El empaquetador no realizó esas operaciones en clientes.
 
@@ -438,9 +440,14 @@ Kuvexta context is optional and never grants workspace access.
 Static checks verify structure, original method preservation and stated boundaries. They do not establish model behavior. Actual discovery, invocation and read-only behavior remain pending per client/version.
 
 ## Provenance and licensing
-[LICENSE](LICENSE), [AUTORIA.md](AUTORIA.md) and [pending selection](licencias/DECISION_PENDIENTE.json) are exact copies. No new license is selected. This is a focused skill distribution, not a copy of Python or its dependencies.
-
-AUTORIA.md intentionally retains three links into the full product's licensing/translation documentation. Those historical targets, and reference-text paths in the pending decision JSON, belong to the full bilingual package and are not included here. They are not runtime skill dependencies. Consult the source package before licensing/distribution decisions:
+This distribution is under the proprietary license in [LICENSE](LICENSE)
+(`LicenseRef-Kuvexta-Proprietary`; not Apache-2.0, MIT, or CC BY 4.0).
+[NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md),
+[USO_RESPONSABLE.md](USO_RESPONSABLE.md), [AUTORIA.md](AUTORIA.md) and
+[AUTHORS](AUTHORS) are included. Third-party components keep their own
+licenses. This is a focused skill distribution, not a copy of Python or its
+dependencies. Tag `v01.01.00` and earlier published releases keep the terms
+those releases stated; this package does not relicense that history.
 """
     else:
         text += """
@@ -463,9 +470,14 @@ El contexto Kuvexta es opcional y nunca concede acceso al workspace.
 Las comprobaciones estáticas verifican estructura, preservación del método y límites declarados. No demuestran el comportamiento del modelo. Descubrimiento, invocación y solo lectura reales quedan pendientes por cliente/versión.
 
 ## Procedencia y licencias
-[LICENSE](LICENSE), [AUTORIA.md](AUTORIA.md) y [selección pendiente](licencias/DECISION_PENDIENTE.json) son copias exactas. No se elige otra licencia. Se distribuye la skill, no Python ni sus dependencias.
-
-AUTORIA.md conserva deliberadamente tres enlaces hacia documentación de licencias/traducción del producto completo. Esos destinos históricos y las rutas de textos de referencia del JSON de decisión pertenecen al paquete bilingüe completo y no se incluyen aquí. No son dependencias de ejecución de la skill. Consulta el paquete fuente antes de decidir sobre licencia/distribución:
+Esta distribución queda bajo la licencia propietaria de [LICENSE](LICENSE)
+(`LicenseRef-Kuvexta-Proprietary`; no es Apache-2.0, MIT ni CC BY 4.0). Se
+incluyen [NOTICE](NOTICE), [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md),
+[USO_RESPONSABLE.md](USO_RESPONSABLE.md), [AUTORIA.md](AUTORIA.md) y
+[AUTHORS](AUTHORS). Los componentes de terceros conservan su licencia. Se
+distribuye la skill, no Python ni sus dependencias. El tag `v01.01.00` y los
+releases anteriores conservan los términos que declaraban; este paquete no
+relicencia ese historial.
 """
     text += "\ncritico-bilingual-v1.zip\n\nSHA-256: " + BASE_HASH + "\n"
     return text.encode("utf-8")
@@ -576,10 +588,13 @@ def acceptance(files):
                 except ValueError as error:
                     broken.append(str(error))
         check(prefix + "runtime-and-guide-links", not broken, "; ".join(broken))
-        legacy_links = list(local_links(prefix+"AUTORIA.md", files[prefix+"AUTORIA.md"]))
-        check(prefix + "historical-links-disclosed", set(legacy_links) == set(ORIGINAL_REFERENCE_LINKS)
-              and BASE_HASH.encode() in files[prefix+"README.en.md"] and BASE_HASH.encode() in files[prefix+"README.es.md"],
-              "Three preserved authorship links refer to full source bundle; not packaged runtime dependencies")
+        check(prefix + "package-hash-disclosed", BASE_HASH.encode() in files[prefix+"README.en.md"]
+              and BASE_HASH.encode() in files[prefix+"README.es.md"],
+              "Historical package hash is disclosed in both READMEs")
+        license_text = files[prefix+"LICENSE"]
+        check(prefix + "proprietary-license", b"LicenseRef-Kuvexta-Proprietary" in license_text
+              and b"Apache License" not in license_text,
+              "Variant LICENSE is the proprietary text, not Apache-2.0")
         if item["control"] == "openai":
             policy = yaml.safe_load(files[prefix+"critico/agents/openai.yaml"])
             check(prefix + "native-policy", policy["policy"]["allow_implicit_invocation"] is False
@@ -659,7 +674,7 @@ Choose one variant per host. Keep the universal variant for other compatible hos
 ## Integrity and provenance
 MANIFEST_SHA256.json covers individual package files and ZIPs, guides and evidence; it excludes itself, the combined ZIP and the post-build inventory to avoid circular hashes. INVENTARIO_DESPUES.json records the combined ZIP hash and preservation results. Original source files, caches, environment, proposals and earlier deliveries are unchanged.
 
-Each variant preserves LICENSE, AUTORIA.md and DECISION_PENDIENTE.json exactly. Authorship links and license-reference paths intentionally still refer to the original full product; they are disclosed in every README, not treated as bundled dependencies. No alternative license is selected. This package was reviewed by its implementing agent, not independently ratified.
+Each variant preserves LICENSE, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md, AUTORIA.md and AUTHORS exactly. The license is proprietary (LicenseRef-Kuvexta-Proprietary), not Apache-2.0. Third-party notices stay with their own licenses. This package was reviewed by its implementing agent, not independently ratified.
 
 ## Candidate lessons
 - LA-xx: portable skill instructions do not make host invocation/permission controls portable.
@@ -677,7 +692,7 @@ Elige una variante por cliente. Usa la universal en otros clientes compatibles s
 ## Integridad y procedencia
 MANIFEST_SHA256.json cubre archivos y ZIP individuales, guías y evidencia; excluye su propio archivo, el ZIP conjunto y el inventario posterior para evitar hashes circulares. INVENTARIO_DESPUES.json registra el hash del ZIP conjunto y la preservación. Fuentes originales, cachés, entorno, propuestas y entregas anteriores siguen intactos.
 
-Cada variante conserva LICENSE, AUTORIA.md y DECISION_PENDIENTE.json exactamente. Los enlaces de autoría y rutas de referencia de licencias siguen apuntando al producto completo original; cada README lo advierte y no los trata como dependencias incluidas. No se selecciona otra licencia. Revisión realizada por el agente implementador, sin ratificación independiente.
+Cada variante conserva LICENSE, NOTICE, THIRD_PARTY_NOTICES.md, USO_RESPONSABLE.md, AUTORIA.md y AUTHORS exactamente. La licencia es propietaria (LicenseRef-Kuvexta-Proprietary), no Apache-2.0. Los avisos de terceros conservan su licencia. Revisión realizada por el agente implementador, sin ratificación independiente.
 
 ## Lecciones candidatas
 - LA-xx: instrucciones portables no hacen portables los controles de invocación/permisos del cliente.

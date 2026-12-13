@@ -1,5 +1,25 @@
 # CHANGELOG
 
+## Sin release — licencia propietaria (13/12/2026)
+
+Decisión de Dirección del 13/12/2026: este árbol usa licencia propietaria
+(`LicenseRef-Kuvexta-Proprietary`, clasificación Other). No es Apache-2.0.
+No se publica en PyPI. No relicencia el tag `v01.01.00` ni los releases
+anteriores, que conservan la declaración que tenían entonces (MIT abreviado
+para el código listado y CC BY-SA 4.0 para los .md).
+
+- `LICENSE`, `NOTICE`, `AUTHORS`, `USO_RESPONSABLE.md`, `pyproject.toml` y
+  `setup.py` quedan coherentes con esa licencia. `pyproject.toml` declara
+  `License :: Other/Proprietary License` y `license.file = LICENSE`.
+- Se retira el catálogo de opciones no activadas (`licencias/DECISION_PENDIENTE.json`
+  y `docs/en/licensing/`) porque afirmaba que ninguna licencia nueva estaba
+  activada. Los avisos de terceros pasan a `THIRD_PARTY_NOTICES.md`.
+- `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1, licencia del propio pacto)
+  y el refuerzo de `SECURITY.md` no conceden licencia sobre el producto.
+- No incluye CAMBIO-17 (configuración congelada `E-3` / `plataforma_terceros`).
+  Ese cambio queda fuera de esta rama.
+- `critic_version` sigue en `3.6.0`. `VERSION` sigue en `01.01.00`.
+
 ## Sin release — puntero al canon (25/11/2026)
 
 - `AGENTS.md`: el canon de gobernanza es `Kuvexta/Gobernanza@main` desde `2026.11.06` (U11); se actualizan `canon_path` y los hashes de `VERSION` y `SHA256SUMS` (el de `SHA256SUMS` ya no coincidía con `main`). Corrección mecánica por literal de Dirección del 25/11/2026 (sha256 `8a79099ce819ccc37dde132e742e0f0999b928264a3ca6d23cebfd4557a746de`). No toca el congelado: `critic_version` sigue en `3.6.0`.

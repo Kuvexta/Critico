@@ -7,8 +7,13 @@
 
 **Autor del proyecto: KUVEXTA GROUP.** Véase [AUTORIA.md](AUTORIA.md).
 
+> **Licencia de este árbol (decisión de Dirección del 13/12/2026):**
+> propietaria, `LicenseRef-Kuvexta-Proprietary` ([`LICENSE`](LICENSE)).
+> El párrafo siguiente describe el 27/10/2026, cuando la selección seguía
+> pendiente. No relicencia el tag `v01.01.00`.
 
-Actualización documental del 27/10/2026: [catálogo de licencias](licencias/README.md) con textos de referencia, comparativa y borradores para decidir más adelante. **Ninguna alternativa nueva está activada.** La declaración abreviada existente en LICENSE se conserva y requiere revisión antes de distribuir.
+
+Actualización documental del 27/10/2026: el catálogo de licencias de esa fecha (textos de referencia, comparativa y borradores) quedó fuera de este árbol el 13/12/2026, cuando la Dirección eligió la licencia propietaria. En aquella fecha ninguna alternativa nueva estaba activada y la declaración abreviada de LICENSE seguía pendiente de revisión.
 
 El paquete actualizado está en `entrega/licencias-v1/critico-con-opciones-licencia-v1.zip`. Su manifiesto vigente está en `entrega/licencias-v1/MANIFIESTO_SHA256.json`; los manifiestos y resultados de cierre-v1 son evidencia histórica del código probado. Dentro del ZIP, los informes originales permanecen bajo `entrega/` y el informe de esta actualización bajo `entrega/licencias-v1/`. Las nuevas comprobaciones son documentales y de integridad, no una repetición de la batería.
 
