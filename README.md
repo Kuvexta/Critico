@@ -10,7 +10,7 @@ rector: **nada se simula y nada se declara demostrado sin evidencia
 verificable** (diseñado ≠ demostrado).
 
 - **Release del repositorio: `01.01.00`** (publicado: tag `v01.01.00` → `a22682f`, autorizado por Dirección el 06/11 en #3, comentario 6702373518)
-- **Metodología congelada: `v3.6.0`** (rúbrica de 108 dimensiones, 8 esquemas y config — verificada por `verify_freeze`)
+- **Metodología congelada: `v3.7.0`** (rúbrica de 108 dimensiones, 8 esquemas y config — verificada por `verify_freeze`). La subida desde `v3.6.0` está en `PENDIENTE_DECISIÓN` (`docs/propuestas/CAMBIO-18.json`).
 
 > **Mapeo de versiones (C2).** Son dos ejes separados: `VERSION` es el
 > **release del producto** (repo, CLI, skill, variantes, herramientas) y
@@ -25,6 +25,7 @@ verificable** (diseñado ≠ demostrado).
 | `01.00.01` | `3.4.0` | `v01.00.01` | `39ec03f` | `8cb8a84f…` | no (calculado `fe7f393f…`) — histórico, el tag no se modifica |
 | `01.00.01` (sin bump) | `3.6.0` | `v3.6.0` | `d23241c` | `b9532948…` | no (calculado `9aabf3a9…`) — corregido en PR-0 |
 | `01.01.00` | `3.6.0` | — (pendiente del literal) | este release | `9aabf3a9…` | sí — `verify_freeze` lo comprueba desde PR-0 |
+| `01.01.00` (sin bump) | `3.7.0` | — (`PENDIENTE_DECISIÓN`) | esta rama | `2b6e0224…` | sí, si `verify_freeze` pasa |
 
 El release `01.00.00` quedó cortado el 2026-10-29 junto al **Banco Universal de
 Pruebas (BUP)** (https://github.com/Kuvexta/BUP). **Rollback de `01.01.00`:**
@@ -92,7 +93,7 @@ python3 scripts/outcome_runner.py metricas --bitacora bitacora.jsonl
 
 ## Reglas (gobernanza)
 
-- Rúbrica, esquemas y config **congelados en v3.6.0**: cualquier cambio exige
+- Rúbrica, esquemas y config **congelados en v3.7.0**: cualquier cambio exige
   propuesta numerada con protocolo y la frase canónica de autorización
   **«OK <8hex>»** (o mandato global de Dirección registrado), más la
   actualización del freeze.

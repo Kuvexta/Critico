@@ -2,12 +2,11 @@
 
 ## Sin release — registro del Crítico de respaldo (13/12/2026)
 
-- `04_critic.config.yaml`: puntero `registro_respaldo` al documento `PD-FAMILIA-RESPALDO-02` en kuvexta-archivo-operativo (ruta `plantillas/reglas/PD_FAMILIA_RESPALDO_02_20261209.md`, sin copiar filas) y flag `critic.command_registry_audit` con `enabled: false`. `config_hash` recalculado. `critic_version` sigue en `3.6.0`.
-- `evals/registro_respaldo.py`: lee ese registro y aplica a cualquier herramienta el laboratorio distinto del Autor, del Tester y de los demás revisores del mismo PR, el rechazo de mini y Flash, la plataforma requerida y los límites de la instrucción. La auditoría de comandos solo corre con el flag encendido.
-- Skill (`metodo`, `formato-salida`, `kuvexta`, `SKILL`, es/en) y variantes regeneradas. `plataformas/gemini-cli` sigue como paquete de instalación.
-- Autorización: «OK Critico», 13/12/2026 17:46 COT.
-- Tests: `test_registro_respaldo` (214 → 223; `docs/SUITE_BASELINE` 214 → 223).
-- Un Tester ausente no ocupa laboratorio. La plataforma de la skill incluye lo que pide el encargo. El bloque `registro_respaldo` del formato vale para el rol de respaldo. `docs/SUITE_BASELINE` 223 → 224.
+- `04_critic.config.yaml`: puntero `registro_respaldo` al documento `PD-FAMILIA-RESPALDO-02` en kuvexta-archivo-operativo (ruta en la configuración, sin copiar filas), `variantes_menores` `[mini, flash, lite]` y flag `critic.command_registry_audit` con `enabled: true`. Apagarla exige un literal de Dirección registrado. Si está apagada, el dictamen lo anota. `critic_version` `3.6.0` → `3.7.0` (solo el número en `03_rubric.yaml`, para que el freeze siga igualando las dos versiones). `config_hash` recalculado.
+- `evals/registro_respaldo.py`: lee ese registro desde `registro_respaldo.ruta`. Aplica a cualquier herramienta el laboratorio distinto del Autor, del Tester si lo hay y de los demás revisores del mismo PR, las variantes menores de la lista, la plataforma requerida y los límites de la instrucción. Un estado fuera de `vigente`/`retirada` es error explícito.
+- Skill (`metodo`, `formato-salida`, es/en) alineada con la sección 6 del registro. Variantes regeneradas. `plataformas/gemini-cli` sigue como paquete de instalación.
+- Propuesta: `docs/propuestas/CAMBIO-18.json`. Autorización: `PENDIENTE_DECISIÓN` de Dirección. No hay literal «OK <8hex>» en un archivo.
+- Tests: `test_registro_respaldo` (214 → 232; `docs/SUITE_BASELINE` 214 → 232).
 
 ## Sin release — licencia propietaria (13/12/2026)
 

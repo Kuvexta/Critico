@@ -1,8 +1,8 @@
 # ============================================================
-# critic.config.yaml — Crítico v3.6.0 (M1 ángulo 15 · M2 Pre-Report Gate · M3 scorecard)
+# critic.config.yaml — Crítico v3.7.0 (M1 ángulo 15 · M2 Pre-Report Gate · M3 scorecard)
 # ============================================================
-critic_version: 3.6.0
-config_hash: "4e868a3cab40b103539cc13c12e4997d057d236d31e58ccb16264036e7ab433a"
+critic_version: 3.7.0
+config_hash: "2b6e02247611b5269c45b212ac8ca10f1f83d795a35768f02099d90a374d2d8e"
 frozen: true
 # --- Guardrails de ejecución ---
 execution:
@@ -286,6 +286,7 @@ registro_respaldo:
   documento: PD-FAMILIA-RESPALDO-02
   repositorio: kuvexta-archivo-operativo
   ruta: plantillas/reglas/PD_FAMILIA_RESPALDO_02_20261209.md
+  variantes_menores: [mini, flash, lite]
 # --- Flags (potenciadores, OFF por defecto) ---
 flags:
   critic.llm_teach_check:       { enabled: false, condition: "API de modelos disponible" }
@@ -294,7 +295,7 @@ flags:
   critic.debate_mode:           { enabled: false, condition: "Defender disponible" }
   critic.adversarial_reviewer:  { enabled: false, condition: "segundo modelo/prompt" }
   critic.trajectory_audit:      { enabled: false, condition: "trazas capturadas" }
-  critic.command_registry_audit: { enabled: false, condition: "lista de comandos de la instrucción de la sesión" }
+  critic.command_registry_audit: { enabled: true, condition: "lista de comandos de la instrucción de la sesión; apagarla exige un literal de Dirección registrado" }
   critic.golden_set:            { enabled: false, condition: "golden dataset definido" }
   critic.red_team_mode:         { enabled: false, condition: "superficie de seguridad" }
   critic.cost_estimator:        { enabled: false, condition: "modelo de coste conocido" }

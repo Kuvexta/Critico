@@ -35,7 +35,7 @@ def main() -> int:
     cfg_hash = hashlib.sha256(cfg_sin_hash.encode('utf-8')).hexdigest()
     chk(c.get('config_hash') == cfg_hash, f"config_hash declarado {c.get('config_hash')} ≠ calculado {cfg_hash} (convención CONTRIBUTING)")
     chk(r.get('rubric_version') == c.get('critic_version'), 'rubric_version ≠ critic_version')
-    chk(c.get('critic_version') == '3.6.0', translate('verify_freeze.0deb5b294d56'))
+    chk(c.get('critic_version') == '3.7.0', translate('verify_freeze.0deb5b294d56'))
     chk(c.get('schema_enforcement', {}).get('version') == '3.4.0', translate('verify_freeze.ac25af333c3c'))
     chk('integration' in c and 'bz109_stack_mapping' in c.get('integration', {}), translate('verify_freeze.c4bac4f3a2a6'))
     # v3.5.0 — sub-perfil ops.cosecha (PROP-COSECHA-001)

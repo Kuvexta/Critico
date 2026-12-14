@@ -1,0 +1,32 @@
+{
+  "id": "CAMBIO-18",
+  "titulo": "Crítico de respaldo agnóstico: registro configurable y critic_version 3.7.0",
+  "archivos": [
+    "04_critic.config.yaml",
+    "03_rubric.yaml",
+    "scripts/verify_freeze.py",
+    "locales/es.json",
+    "locales/en.json",
+    "evals/registro_respaldo.py",
+    "tests/test_registro_respaldo.py",
+    "skills/critico/references/metodo.md",
+    "skills/critico/references/en/method.md",
+    "skills/critico/references/formato-salida.md",
+    "skills/critico/references/en/output-format.md"
+  ],
+  "detalle": {
+    "04_critic.config.yaml": "registro_respaldo.ruta y variantes_menores [mini, flash, lite]. critic.command_registry_audit enabled true. Apagarla exige un literal de Dirección registrado. critic_version 3.6.0 a 3.7.0. config_hash recalculado. Sin filas del registro.",
+    "03_rubric.yaml": "solo rubric_version 3.7.0, para igualar critic_version. Dimensiones intactas.",
+    "scripts/verify_freeze.py": "la versión esperada pasa a 3.7.0. locales es/en dicen lo mismo.",
+    "evals/registro_respaldo.py": "la ruta sale de la configuración. Rol normalizado. Variantes menores configurables. Tester ausente no ocupa laboratorio. Estado fuera de vigente/retirada es error. Si la auditoría está apagada, el dictamen lo anota."
+  },
+  "no_toca": [
+    "evals/validators.py",
+    "05_schema/",
+    "critico_cli.py",
+    "lista de clientes de scripts/package_cli_ide_skills.py",
+    "probar_todo.py"
+  ],
+  "validacion": "verify_freeze, verificar_release, package_cli_ide_skills.py --check, build_manifest.py --check, pytest tests/test_registro_respaldo.py y la suite. docs/SUITE_BASELINE sube con los tests nuevos.",
+  "autorizacion": "PENDIENTE_DECISIÓN"
+}

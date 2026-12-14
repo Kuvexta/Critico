@@ -20,10 +20,10 @@ registro_respaldo:                  # only when the role is the backup Critic: r
   laboratorio: "<different from the Author, the Tester and the other reviewers of the same PR>"
   familia: "<family of the row>"
   rol: "<role admitted by the row>"
-  modelo: "<not mini or Flash>"
-  plataforma: "<required platform>"
+  modelo: "<not mini, nor Flash, nor Lite, nor another minor variant from the list>"
+  plataforma: "<required platform, with what the assignment asks for>"
   respeta_limites: true
-auditoria_comandos: ["<command>"]   # only if critic.command_registry_audit is on; a command outside the list invalidates the verdict
+auditoria_comandos: ["<command>"]   # critic.command_registry_audit starts on; if it was off, the verdict says so. While the option is on, a command outside the list invalidates the verdict
 artifact_binding: {head: <sha>, tree: <sha>, bundle_sha256: <manifest sha256>, config_hash: <…>, critic_version: <…>}
 ```
 

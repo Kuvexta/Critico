@@ -20,10 +20,10 @@ registro_respaldo:                  # solo si el rol es el Crítico de respaldo:
   laboratorio: "<distinto del Autor, del Tester y de los demás revisores del mismo PR>"
   familia: "<familia de la fila>"
   rol: "<rol admitido por la fila>"
-  modelo: "<no mini ni Flash>"
-  plataforma: "<plataforma requerida>"
+  modelo: "<no mini, ni Flash, ni Lite, ni otra variante menor de la lista>"
+  plataforma: "<plataforma requerida, con lo que pide el encargo>"
   respeta_limites: true
-auditoria_comandos: ["<comando>"]   # solo si critic.command_registry_audit está encendido; un comando fuera de la lista invalida el dictamen
+auditoria_comandos: ["<comando>"]   # critic.command_registry_audit viene encendida; si estaba apagada, el dictamen lo anota. Con la opción encendida, un comando fuera de la lista invalida el dictamen
 artifact_binding: {head: <sha>, tree: <sha>, bundle_sha256: <sha256 del manifest>, config_hash: <…>, critic_version: <…>}
 ```
 
