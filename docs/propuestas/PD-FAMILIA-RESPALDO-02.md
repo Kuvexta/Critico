@@ -2,7 +2,7 @@
 
 La propuesta numerada está en [`CAMBIO-18.json`](CAMBIO-18.json).
 
-**Autorización:** `PENDIENTE_DECISIÓN` de Dirección. No hay frase «OK <8hex>» registrada en un archivo.
+**Autorización:** 13/12/2026, 9:44 p.m. COT. «Autorizo CAMBIO-18 de Critico: 04_critic.config.yaml a critic_version 3.7.0, según Critico#8 cabeza 1a55fc6b». sha256 `c28948c0046c0e4b8afe9675216db21e9343894a6dc2d3e80928223a23345159`. El literal cubre la cabeza `1a55fc6b`.
 
 **Registro:** kuvexta-archivo-operativo, ruta en `04_critic.config.yaml` (`plantillas/reglas/PD_FAMILIA_RESPALDO_02_20261209.md`, merge de archivo#739, `b9b3a2ce`). Este repositorio no copia las filas.
 

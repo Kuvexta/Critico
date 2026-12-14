@@ -12,7 +12,11 @@
     "skills/critico/references/metodo.md",
     "skills/critico/references/en/method.md",
     "skills/critico/references/formato-salida.md",
-    "skills/critico/references/en/output-format.md"
+    "skills/critico/references/en/output-format.md",
+    "skills/critico/SKILL.md",
+    "skills/critico/SKILL.es.md",
+    "skills/critico/references/kuvexta.md",
+    "skills/critico/references/en/kuvexta.md"
   ],
   "detalle": {
     "04_critic.config.yaml": "registro_respaldo.ruta y variantes_menores [mini, flash, lite]. critic.command_registry_audit enabled true. Apagarla exige un literal de Dirección registrado. critic_version 3.6.0 a 3.7.0. config_hash recalculado. Sin filas del registro.",

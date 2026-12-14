@@ -10,7 +10,7 @@ rector: **nada se simula y nada se declara demostrado sin evidencia
 verificable** (diseñado ≠ demostrado).
 
 - **Release del repositorio: `01.01.00`** (publicado: tag `v01.01.00` → `a22682f`, autorizado por Dirección el 06/11 en #3, comentario 6702373518)
-- **Metodología congelada: `v3.7.0`** (rúbrica de 108 dimensiones, 8 esquemas y config — verificada por `verify_freeze`). La subida desde `v3.6.0` está en `PENDIENTE_DECISIÓN` (`docs/propuestas/CAMBIO-18.json`).
+- **Metodología congelada: `v3.7.0`** (rúbrica de 108 dimensiones, 8 esquemas y config — verificada por `verify_freeze`). Autorización, 13/12/2026, 9:44 p.m. COT, en `docs/propuestas/CAMBIO-18.json`: «Autorizo CAMBIO-18 de Critico: 04_critic.config.yaml a critic_version 3.7.0, según Critico#8 cabeza 1a55fc6b» (sha256 `c28948c0046c0e4b8afe9675216db21e9343894a6dc2d3e80928223a23345159`).
 
 > **Mapeo de versiones (C2).** Son dos ejes separados: `VERSION` es el
 > **release del producto** (repo, CLI, skill, variantes, herramientas) y
@@ -25,7 +25,7 @@ verificable** (diseñado ≠ demostrado).
 | `01.00.01` | `3.4.0` | `v01.00.01` | `39ec03f` | `8cb8a84f…` | no (calculado `fe7f393f…`) — histórico, el tag no se modifica |
 | `01.00.01` (sin bump) | `3.6.0` | `v3.6.0` | `d23241c` | `b9532948…` | no (calculado `9aabf3a9…`) — corregido en PR-0 |
 | `01.01.00` | `3.6.0` | — (pendiente del literal) | este release | `9aabf3a9…` | sí — `verify_freeze` lo comprueba desde PR-0 |
-| `01.01.00` (sin bump) | `3.7.0` | — (`PENDIENTE_DECISIÓN`) | esta rama | `2b6e0224…` | sí, si `verify_freeze` pasa |
+| `01.01.00` (sin bump) | `3.7.0` | — (literal 13/12/2026, 9:44 p.m. COT, sha256 `c28948c0…`) | `1a55fc6b` | `2b6e0224…` | sí — `verify_freeze` lo comprueba |
 
 El release `01.00.00` quedó cortado el 2026-10-29 junto al **Banco Universal de
 Pruebas (BUP)** (https://github.com/Kuvexta/BUP). **Rollback de `01.01.00`:**

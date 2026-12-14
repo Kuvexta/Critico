@@ -215,6 +215,25 @@ def test_segunda_tabla_no_entra_y_la_barra_escapada_no_parte_la_fila(tmp_path):
     assert filas[1]["condiciones"] == "limite | extra"
 
 
+def test_segunda_tabla_de_cinco_columnas_con_encabezado_distinto(tmp_path):
+    texto = """\
+| Herramienta | Laboratorio y familia | Roles admitidos | Condiciones | Estado |
+|---|---|---|---|---|
+| herramienta-b | Laboratorio B · familia 2 | Crítico (revisor de otra familia) | ok | vigente |
+
+texto entre tablas
+
+| Alfa | Beta | Gamma | Delta | Epsilon |
+|---|---|---|---|---|
+| fantasma | Laboratorio Z · familia 9 | Crítico (revisor de otra familia) | no entra | vigente |
+"""
+    filas = rr.leer_filas(texto)
+    assert [f["herramienta"] for f in filas] == ["herramienta-b"]
+    out = _eval(tmp_path, texto=texto)
+    assert out["admitido"] is True
+    assert out["fila"]["herramienta"] == "herramienta-b"
+
+
 def test_estado_fuera_del_vocabulario(tmp_path):
     texto = REGISTRO.replace("| retirada |", "| raro |", 1)
     out = _eval(tmp_path, texto=texto)

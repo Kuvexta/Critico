@@ -93,16 +93,22 @@ def _es_encabezado(celdas: list[str]) -> bool:
 
 
 def leer_filas(texto: str) -> list[dict]:
-    """Primera tabla de cinco campos. Un segundo encabezado cierra la tabla."""
-    lineas = [ln for ln in texto.splitlines() if ln.strip().startswith("|")]
+    """Primera tabla de cinco campos. Se cierra en la primera línea que no empieza por '|'."""
+    lineas = texto.splitlines()
     for i, linea in enumerate(lineas):
+        if not linea.strip().startswith("|"):
+            continue
         cabeza = _celdas(linea)
-        if not _es_encabezado(cabeza) or i + 1 >= len(lineas) or not _es_separador(_celdas(lineas[i + 1])):
+        if (not _es_encabezado(cabeza) or i + 1 >= len(lineas)
+                or not lineas[i + 1].strip().startswith("|")
+                or not _es_separador(_celdas(lineas[i + 1]))):
             continue
         filas = []
         for ln in lineas[i + 2:]:
+            if not ln.strip().startswith("|"):
+                break
             celdas = _celdas(ln)
-            if _es_encabezado(celdas) or _es_separador(celdas) or len(celdas) != len(COLUMNAS):
+            if _es_separador(celdas) or len(celdas) != len(COLUMNAS):
                 break
             herramienta, lab_fam, roles, condiciones, estado = celdas
             estado_norm = estado.strip().casefold()

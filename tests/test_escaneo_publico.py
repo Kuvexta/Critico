@@ -80,7 +80,7 @@ def _correr(repo: Path, nombres: str | None, *args: str, ci: bool = False):
         env["CI"] = env["GITHUB_ACTIONS"] = "true"
     if nombres is not None:
         env["ESCANEO_NOMBRES"] = nombres
-    r = sp.run([sys.executable, "-B", "scripts/escaneo_publico.py", *args], cwd=repo, capture_output=True, text=True, env=env)
+    r = sp.run([sys.executable, "-B", "scripts/escaneo_publico.py", *args], cwd=repo, capture_output=True, text=True, encoding="utf-8", env=env)
     return r.returncode, r.stdout + r.stderr
 
 

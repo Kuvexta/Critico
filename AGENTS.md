@@ -6,7 +6,7 @@ humanos es [`README.md`](README.md).
 
 ## Qué es este repositorio
 
-- **El Crítico**: metodología congelada **v3.6.0** (`critic_version` en `04_critic.config.yaml`) (rúbrica de 108 dimensiones,
+- **El Crítico**: metodología congelada **3.7.0** (`critic_version` en `04_critic.config.yaml`) (rúbrica de 108 dimensiones,
   8 esquemas, config) de revisión crítica (**GATE B**) y gobernanza de
   propuestas. Herramienta de análisis **defensivo**, de solo lectura.
 - Los **registros de gobernanza** (propuestas, actas, entregas) **NO están

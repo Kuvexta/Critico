@@ -5,8 +5,8 @@
 - `04_critic.config.yaml`: puntero `registro_respaldo` al documento `PD-FAMILIA-RESPALDO-02` en kuvexta-archivo-operativo (ruta en la configuración, sin copiar filas), `variantes_menores` `[mini, flash, lite]` y flag `critic.command_registry_audit` con `enabled: true`. Apagarla exige un literal de Dirección registrado. Si está apagada, el dictamen lo anota. `critic_version` `3.6.0` → `3.7.0` (solo el número en `03_rubric.yaml`, para que el freeze siga igualando las dos versiones). `config_hash` recalculado.
 - `evals/registro_respaldo.py`: lee ese registro desde `registro_respaldo.ruta`. Aplica a cualquier herramienta el laboratorio distinto del Autor, del Tester si lo hay y de los demás revisores del mismo PR, las variantes menores de la lista, la plataforma requerida y los límites de la instrucción. Un estado fuera de `vigente`/`retirada` es error explícito.
 - Skill (`metodo`, `formato-salida`, es/en) alineada con la sección 6 del registro. Variantes regeneradas. `plataformas/gemini-cli` sigue como paquete de instalación.
-- Propuesta: `docs/propuestas/CAMBIO-18.json`. Autorización: `PENDIENTE_DECISIÓN` de Dirección. No hay literal «OK <8hex>» en un archivo.
-- Tests: `test_registro_respaldo` (214 → 232; `docs/SUITE_BASELINE` 214 → 232).
+- Propuesta: `docs/propuestas/CAMBIO-18.json`. Autorización, 13/12/2026, 9:44 p.m. COT: «Autorizo CAMBIO-18 de Critico: 04_critic.config.yaml a critic_version 3.7.0, según Critico#8 cabeza 1a55fc6b» (sha256 `c28948c0046c0e4b8afe9675216db21e9343894a6dc2d3e80928223a23345159`).
+- Tests: `test_registro_respaldo` (214 → 233; `docs/SUITE_BASELINE` 214 → 233).
 
 ## Sin release — licencia propietaria (13/12/2026)
 
