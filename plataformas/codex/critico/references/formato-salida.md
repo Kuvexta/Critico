@@ -14,7 +14,7 @@ independence:                       # cada campo: valor + una línea de evidenci
   same_context:      {value: false, evidence: "<qué recibiste para revisar y de dónde>"}
   same_memory:       {value: false, evidence: "<memoria usada o «ninguna»>"}
   same_author:       {value: false, evidence: "<autoría registrada del artefacto y del gate>"}
-registro_respaldo:                  # Crítico de respaldo: fila de PD-FAMILIA-RESPALDO-02; el cliente no asigna el rol
+registro_respaldo:                  # solo si el rol es el Crítico de respaldo: fila de PD-FAMILIA-RESPALDO-02; el cliente no asigna el rol
   documento: PD-FAMILIA-RESPALDO-02
   herramienta: "<fila vigente que admite el rol>"
   laboratorio: "<distinto del Autor, del Tester y de los demás revisores del mismo PR>"

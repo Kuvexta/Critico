@@ -135,6 +135,19 @@ def test_registro_ilegible(tmp_path):
     assert out["mode"] == "AUTOCONTROL"
 
 
+def test_sin_tester_ese_laboratorio_no_esta_ocupado(tmp_path):
+    ruta = _escribir(tmp_path)
+    for ocupados in (
+        {"autor": "Laboratorio A", "revisores": []},
+        {"autor": "Laboratorio A", "tester": "", "revisores": ["Laboratorio D"]},
+    ):
+        out = rr.evaluar(ruta, _candidato(), ocupados, _instruccion(), auditar_comandos=False)
+        assert out["admitido"] is True, ocupados
+        assert out["mode"] == "INDEPENDIENTE"
+    sin_autor = rr.evaluar(ruta, _candidato(), {"tester": "Laboratorio C", "revisores": []}, _instruccion(), auditar_comandos=False)
+    assert sin_autor["codigos"] == ["LABORATORIO_NO_COMPROBADO"]
+
+
 def test_limites_de_la_instruccion(tmp_path):
     ruta = _escribir(tmp_path)
     out = rr.evaluar(ruta, _candidato(respeta_limites=False), _ocupados(), _instruccion(), auditar_comandos=False)

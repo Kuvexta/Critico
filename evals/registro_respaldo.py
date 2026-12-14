@@ -95,14 +95,17 @@ def _norm(valor) -> str:
 
 
 def _laboratorios_ocupados(ocupados: dict) -> list[str] | None:
+    """El Autor ocupa siempre un laboratorio. Un Tester ausente no ocupa ninguno."""
     if not isinstance(ocupados, dict):
         return None
     autor = str(ocupados.get("autor") or "").strip()
-    tester = str(ocupados.get("tester") or "").strip()
     revisores = ocupados.get("revisores")
-    if not autor or not tester or not isinstance(revisores, list):
+    if not autor or not isinstance(revisores, list):
         return None
-    labs = [autor, tester]
+    labs = [autor]
+    tester = str(ocupados.get("tester") or "").strip()
+    if tester:
+        labs.append(tester)
     for revisor in revisores:
         nombre = str(revisor or "").strip()
         if not nombre:

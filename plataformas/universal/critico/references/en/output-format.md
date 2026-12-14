@@ -14,7 +14,7 @@ independence:                       # each field: value + one evidence line; wit
   same_context:      {value: false, evidence: "<what you received to review and from where>"}
   same_memory:       {value: false, evidence: "<memory used or “none”>"}
   same_author:       {value: false, evidence: "<recorded authorship of the artifact and the gate>"}
-registro_respaldo:                  # backup Critic: row from PD-FAMILIA-RESPALDO-02; the client does not assign the role
+registro_respaldo:                  # only when the role is the backup Critic: row from PD-FAMILIA-RESPALDO-02; the client does not assign the role
   documento: PD-FAMILIA-RESPALDO-02
   herramienta: "<eligible row that admits the role>"
   laboratorio: "<different from the Author, the Tester and the other reviewers of the same PR>"

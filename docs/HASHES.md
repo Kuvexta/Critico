@@ -10,7 +10,7 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | 13_Diseno_Completo_Universal_Critico.md | vigente | a2f28f57f59dd9278e64721f58c2fa5037e288e665df4effdc4fd885534dbe8c |
 | 03_rubric.yaml | vigente | 54c7e629bfe03511cea9b7ffd8661709c51cbd2d093b1544b61f27f32cc6eb2f |
 | 04_critic.config.yaml | vigente | f55373b0fcf2999d380cff8407db914832c46f6560ed9e8b54cd042a420dd8ee |
-| CHANGELOG.md | vigente | fe2d50d49dc8280f3ce15e88a5a573da374c1773bc92a796818e40c50e7d0a33 |
+| CHANGELOG.md | vigente | 4a0dc4b65410b1741b12ba0ceb86a4b8242cb3612d84be4cde427621257c22fd |
 | LECCIONES_APRENDIDAS.md | vigente | dbd795d0b48d599dd211f329d7263f4afdb33f8ad4696500855ce4fef9e4cb32 |
 | INCIDENTES.md | vigente | 131db8c09483f1082a4d172a299e651d9b00f808a1cc591aafb2b48c9ea7aff3 |
 | README_PRODUCTO.md | vigente | e5b7d2d4df361e3f356217359df408300f242a939a8767ee270eeeff96b7f305 |
@@ -22,7 +22,7 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | run_tests.py | vigente | 0268e49fac93956c3cf6eaf95d8d0f2febc7bf40a27e33f20b8bd198c9abacf5 |
 | requirements.txt | vigente | dc961ede1b0c1f376a9fbdd02b429d0e744a9e2678289b3b931f2b74a2523e59 |
 | LICENSE | vigente | a195d296a068aea582072f4c4d0b163cde18f7e8a6e0dbee4afe5125678d55cf |
-| docs/SUITE_BASELINE | vigente | 094395ba86ece5655ac515da0ca860a49a3f3d2cc1064131be4a8cc39ad71c6a |
+| docs/SUITE_BASELINE | vigente | 7d95d2923118bf3cdf3f5d4600b1df557deb75d0ca2ef0f8d3718c3691c86455 |
 | AGENTS.md | vigente | 6d156abf69fe04d7280c2c6ba3e3b39447665aa789dbc7129de275593d1da004 |
 | tests/requirements.txt | vigente | 5bdf37e2e28251b8064532a50142344235098315ed7804d76f89e39f69d166cb |
 | docs/guia_subperfil_ops_cosecha.md | vigente | f2b6b30a2928764d1760a6c1a8b02156eee11c8964701e641ed634bd02574f69 |

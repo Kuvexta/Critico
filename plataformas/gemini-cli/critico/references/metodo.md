@@ -20,9 +20,9 @@ Antes de revisar, rellena la ficha de independencia con hechos comprobables, no 
 
 El rol de Crítico de respaldo no nombra una herramienta. La fila la trae el registro `PD-FAMILIA-RESPALDO-02` (kuvexta-archivo-operativo): herramienta, laboratorio, familia, roles, condiciones y estado. El cliente donde está instalada esta skill no asigna el rol. Para ese rol, además de los cinco campos:
 
-- el laboratorio de la fila es distinto del laboratorio del Autor, del Tester y de los demás revisores del mismo PR;
+- el laboratorio de la fila es distinto del laboratorio del Autor, del Tester si lo hay, y de los demás revisores del mismo PR. Si no hay Tester, ese laboratorio no está ocupado;
 - el modelo no es mini ni Flash;
-- la plataforma requerida está disponible;
+- la plataforma requerida está disponible y tiene lo que pide el encargo;
 - la sesión respeta los límites que escribe la instrucción;
 - si `critic.command_registry_audit` está encendido, el dictamen trae la auditoría del registro de comandos. Un comando fuera de la lista de la instrucción invalida el dictamen.
 

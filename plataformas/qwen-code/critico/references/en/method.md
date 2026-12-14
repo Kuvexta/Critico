@@ -20,9 +20,9 @@ Before reviewing, fill in the independence card with checkable facts, not declar
 
 The backup Critic role does not name a tool. The row comes from the `PD-FAMILIA-RESPALDO-02` registry (kuvexta-archivo-operativo): tool, laboratory, family, roles, conditions and status. The client where this skill is installed does not assign the role. For that role, in addition to the five fields:
 
-- the row's laboratory differs from the Author's, the Tester's and the other reviewers' of the same PR;
+- the row's laboratory differs from the Author's, from the Tester's when there is one, and from the other reviewers' of the same PR. If there is no Tester, that laboratory is not occupied;
 - the model is not mini or Flash;
-- the required platform is available;
+- the required platform is available and has what the assignment asks for;
 - the session respects the limits written in the instruction;
 - if `critic.command_registry_audit` is on, the verdict brings the command-registry audit. A command outside the instruction's list invalidates the verdict.
 

@@ -7,6 +7,7 @@
 - Skill (`metodo`, `formato-salida`, `kuvexta`, `SKILL`, es/en) y variantes regeneradas. `plataformas/gemini-cli` sigue como paquete de instalación.
 - Autorización: «OK Critico», 13/12/2026 17:46 COT.
 - Tests: `test_registro_respaldo` (214 → 223; `docs/SUITE_BASELINE` 214 → 223).
+- Un Tester ausente no ocupa laboratorio. La plataforma de la skill incluye lo que pide el encargo. El bloque `registro_respaldo` del formato vale para el rol de respaldo. `docs/SUITE_BASELINE` 223 → 224.
 
 ## Sin release — licencia propietaria (13/12/2026)
 
