@@ -28,5 +28,9 @@
     "probar_todo.py"
   ],
   "validacion": "verify_freeze, verificar_release, package_cli_ide_skills.py --check, build_manifest.py --check, pytest tests/test_registro_respaldo.py y la suite. docs/SUITE_BASELINE sube con los tests nuevos.",
-  "autorizacion": "PENDIENTE_DECISIÓN"
+  "autorizacion": {
+    "literal": "Autorizo CAMBIO-18 de Critico: 04_critic.config.yaml a critic_version 3.7.0, según Critico#8 cabeza 1a55fc6b",
+    "sha256": "c28948c0046c0e4b8afe9675216db21e9343894a6dc2d3e80928223a23345159",
+    "fecha_hora": "13/12/2026, 9:44 p.m. COT"
+  }
 }
