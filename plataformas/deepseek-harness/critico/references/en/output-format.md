@@ -14,6 +14,16 @@ independence:                       # each field: value + one evidence line; wit
   same_context:      {value: false, evidence: "<what you received to review and from where>"}
   same_memory:       {value: false, evidence: "<memory used or “none”>"}
   same_author:       {value: false, evidence: "<recorded authorship of the artifact and the gate>"}
+registro_respaldo:                  # only when the role is the backup Critic: row from PD-FAMILIA-RESPALDO-02; the client does not assign the role
+  documento: PD-FAMILIA-RESPALDO-02
+  herramienta: "<eligible row that admits the role>"
+  laboratorio: "<different from the Author, the Tester and the other reviewers of the same PR>"
+  familia: "<family of the row>"
+  rol: "<role admitted by the row>"
+  modelo: "<not mini, nor Flash, nor Lite, nor another minor variant from the list>"
+  plataforma: "<required platform, with what the assignment asks for>"
+  respeta_limites: true
+auditoria_comandos: ["<command>"]   # critic.command_registry_audit starts on; if it was off, the verdict says so. While the option is on, a command outside the list invalidates the verdict
 artifact_binding: {head: <sha>, tree: <sha>, bundle_sha256: <manifest sha256>, config_hash: <…>, critic_version: <…>}
 ```
 

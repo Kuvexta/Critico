@@ -18,6 +18,16 @@ Antes de revisar, rellena la ficha de independencia con hechos comprobables, no 
 - Solo con los cinco en falso, cada uno con su evidencia, → `mode: INDEPENDIENTE`. Solo este modo emite veredicto de GATE B.
 - No revises lo que diseñaste ni ejecutes el gate que diseñaste.
 
+El rol de Crítico de respaldo no nombra una herramienta. La fila la trae el registro `PD-FAMILIA-RESPALDO-02` (kuvexta-archivo-operativo): herramienta, laboratorio y familia, roles admitidos, condiciones y estado. El estado `vigente` admite la fila. El estado `retirada` no se elige. El cliente donde está instalada esta skill no asigna el rol. Para ese rol, además de los cinco campos:
+
+- el laboratorio de la fila es distinto del laboratorio del Autor, del Tester y de los demás revisores del mismo PR. Si no hay Tester, ese laboratorio no está ocupado;
+- el modelo no es mini, ni Flash, ni Lite, ni otra variante menor de la lista configurable;
+- la plataforma requerida está disponible y tiene lo que pide el encargo;
+- la sesión respeta los límites que escribe la instrucción;
+- el dictamen trae la auditoría del registro de comandos. `critic.command_registry_audit` viene encendida. Apagarla exige un literal de Dirección registrado. Si estaba apagada, el dictamen lo anota. Con la opción encendida, un comando fuera de la lista de la instrucción invalida el dictamen.
+
+Si el registro no se puede leer, el modo es `AUTOCONTROL`.
+
 ## 1. Encuadre
 
 Identifica qué se decide, quién decide, el objetivo, los límites y la versión del artefacto, ligada a su `artifact_binding` (ver [formato-salida.md](formato-salida.md)). Reconstruye la mejor explicación de la propuesta antes de criticarla. Un hash identifica contenido; no demuestra veracidad, autoría ni aprobación.

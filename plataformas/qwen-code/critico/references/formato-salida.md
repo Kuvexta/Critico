@@ -14,6 +14,16 @@ independence:                       # cada campo: valor + una línea de evidenci
   same_context:      {value: false, evidence: "<qué recibiste para revisar y de dónde>"}
   same_memory:       {value: false, evidence: "<memoria usada o «ninguna»>"}
   same_author:       {value: false, evidence: "<autoría registrada del artefacto y del gate>"}
+registro_respaldo:                  # solo si el rol es el Crítico de respaldo: fila de PD-FAMILIA-RESPALDO-02; el cliente no asigna el rol
+  documento: PD-FAMILIA-RESPALDO-02
+  herramienta: "<fila vigente que admite el rol>"
+  laboratorio: "<distinto del Autor, del Tester y de los demás revisores del mismo PR>"
+  familia: "<familia de la fila>"
+  rol: "<rol admitido por la fila>"
+  modelo: "<no mini, ni Flash, ni Lite, ni otra variante menor de la lista>"
+  plataforma: "<plataforma requerida, con lo que pide el encargo>"
+  respeta_limites: true
+auditoria_comandos: ["<comando>"]   # critic.command_registry_audit viene encendida; si estaba apagada, el dictamen lo anota. Con la opción encendida, un comando fuera de la lista invalida el dictamen
 artifact_binding: {head: <sha>, tree: <sha>, bundle_sha256: <sha256 del manifest>, config_hash: <…>, critic_version: <…>}
 ```
 

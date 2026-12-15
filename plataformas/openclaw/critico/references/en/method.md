@@ -18,6 +18,16 @@ Before reviewing, fill in the independence card with checkable facts, not declar
 - Only with all five false, each with its evidence → `mode: INDEPENDIENTE`. Only this mode issues a GATE B verdict.
 - Do not review what you designed, and do not run the gate you designed.
 
+The backup Critic role does not name a tool. The row comes from the `PD-FAMILIA-RESPALDO-02` registry (kuvexta-archivo-operativo): tool, laboratory and family, admitted roles, conditions and status. Status `vigente` admits the row. Status `retirada` is not chosen. The client where this skill is installed does not assign the role. For that role, in addition to the five fields:
+
+- the row's laboratory differs from the Author's, the Tester's and the other reviewers' of the same PR. If there is no Tester, that laboratory is not occupied;
+- the model is not mini, nor Flash, nor Lite, nor another minor variant from the configurable list;
+- the required platform is available and has what the assignment asks for;
+- the session respects the limits written in the instruction;
+- the verdict brings the command-registry audit. `critic.command_registry_audit` starts on. Turning it off requires a registered Dirección literal. If it was off, the verdict says so. While the option is on, a command outside the instruction's list invalidates the verdict.
+
+If the registry cannot be read, the mode is `AUTOCONTROL`.
+
 ## 1. Framing
 
 Identify the decision, decision maker, objective, boundaries and artifact version, bound to its `artifact_binding` (see [output-format.md](output-format.md)). Reconstruct the proposal's strongest explanation before criticizing it. A hash identifies content; it does not demonstrate truth, authorship or approval.

@@ -19,7 +19,7 @@ El nivel de control lo fija el riesgo: trabajo reversible en rama, piloto o PR =
 | Nivel | Quién | Cuenta como gate | Salida |
 |---|---|---|---|
 | **AUTOCONTROL** | El propio autor, en su sesión, con la skill | **No** | Mejora la entrega antes de pedir revisión |
-| **INDEPENDIENTE** | Revisor de otra familia de modelo, sin la sesión, el contexto ni la memoria del autor, y sin leer su autocontrol | Sí (GATE B) | Veredicto ligado al `artifact_binding` exacto |
+| **INDEPENDIENTE** | Revisor de otra familia de modelo, sin la sesión, el contexto ni la memoria del autor, y sin leer su autocontrol. El Crítico de respaldo es cualquier herramienta cuya fila vigente en `PD-FAMILIA-RESPALDO-02` admita el rol; su laboratorio es distinto del Autor, del Tester y de los demás revisores del mismo PR | Sí (GATE B) | Veredicto ligado al `artifact_binding` exacto |
 
 **Separación:** nadie revisa lo que diseñó ni ejecuta el gate que diseñó. La independencia se demuestra con la ficha de [metodo.md](metodo.md) §0, no se declara.
 
