@@ -23,7 +23,7 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | requirements.txt | vigente | dc961ede1b0c1f376a9fbdd02b429d0e744a9e2678289b3b931f2b74a2523e59 |
 | LICENSE | vigente | a195d296a068aea582072f4c4d0b163cde18f7e8a6e0dbee4afe5125678d55cf |
 | docs/SUITE_BASELINE | vigente | 5f8064636753265c7f1b1ee075df77e1ae9bce7e94831de583784a0c13eb902f |
-| AGENTS.md | vigente | 59f414ac575152aae3032db6691809d650edff6b8f13d53acfc8d4c946ae856f |
+| AGENTS.md | vigente | 6c2996742e574db88753963ca9a768754731a8940dcac9729e04f21c53b66ba8 |
 | tests/requirements.txt | vigente | 5bdf37e2e28251b8064532a50142344235098315ed7804d76f89e39f69d166cb |
 | docs/guia_subperfil_ops_cosecha.md | vigente | f2b6b30a2928764d1760a6c1a8b02156eee11c8964701e641ed634bd02574f69 |
 | docs/propuestas/PROP-COSECHA-001.md | vigente | a395a4ff5882fc097ea59d4413c6e99a4dd08107faf930882280c796bbc2878d |
