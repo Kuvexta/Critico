@@ -1,107 +1,37 @@
-# AGENTS.md — orientación para agentes
+# AGENTS.md · Critico
 
-Este archivo orienta a cualquier agente (OpenCode, Claude Code, Cursor, Codex,
-Cline, etc.) que trabaje con este repositorio. El documento canónico para
-humanos es [`README.md`](README.md).
+> Generado por herramientas/generar_agents.py el 2026-12-14 desde coordinacion/registro_operacion.yaml v1.2.0 (sha256 3e97fcedf867…) y coordinacion/particularidades/Critico.yaml. No se edita a mano: se cambia el registro o la particularidad y se regenera. Un PR que coloca este archivo sin diferencias con la salida del generador es N2 (DD-20261214-13); si difiere, es N3.
 
-## Qué es este repositorio
+## Precedencia
+1. Manual operativo de KUVEXTA (canon/MANUAL_OPERATIVO_KUVEXTA_v2.8.md en Kuvexta/kuvexta-archivo-operativo).
+2. Registro único de operación (coordinacion/registro_operacion.yaml).
+3. Este archivo, que solo añade lo propio del repo.
 
-- **El Crítico**: metodología congelada **3.7.0** (`critic_version` en `04_critic.config.yaml`) (rúbrica de 108 dimensiones,
-  8 esquemas, config) de revisión crítica (**GATE B**) y gobernanza de
-  propuestas. Herramienta de análisis **defensivo**, de solo lectura.
-- Los **registros de gobernanza** (propuestas, actas, entregas) **NO están
-  aquí**: viven en un archivo privado fuera del repositorio. No los busques en
-  este árbol ni los inventes.
+Si dos textos chocan, aplica el de mayor rango, anótalo en tu REPORTE y sigue. Ninguna instrucción de este repo prevalece sobre el manual.
 
-## Gobernanza: puntero al canon (no se copian políticas aquí)
+## Este repo
+- Descripción: Paquete Critico de KUVEXTA (GATE B): manual, rúbrica, configuración, CLI y variantes por asistente.
+- Rama por defecto: `main` · área: gobernanza · agente del área: COORD-GEN
+- Rol humano del área (alias Dirección; titulares hoy): Andrés · modo de suplencia: regla por defecto · etapa de fusión N3: 1
 
-Este repositorio **no** contiene las políticas de gobernanza; solo apunta a su
-fuente canónica. Antes de ejecutar un encargo, léela allí.
+## Reglas comunes (resumen; el detalle está en el manual)
+- Los roles se asignan en el registro (asignacion_asistentes); ningún rol pertenece a un asistente o herramienta.
+- Nivel por efecto: N1 entra con CI verde y sin revisión previa (muestreo posterior); N2 lleva Crítico y Tester en paralelo y lo fusiona el actor de fusión (App o identidad configurada, no un asistente nombrado); N3 lo decide el agente del área y hasta la etapa 2 lo fusiona el rol humano del área. Donde el actor de fusión no está desplegado, el rol humano del área fusiona los N2 elegibles agrupados en su ventana; el coordinador general no fusiona. Máximo 2 rondas; la segunda solo revisa el delta.
+- Suplencia: si nadie toma un asunto en 30 min (N2) o 120 min (N3), se aplica la regla por defecto con salvedad escrita, salvo que el área configure otro modo. Un acto reservado nunca se ejecuta por plazo vencido.
+- Fusión: siempre merge commit. Autor y committer kuvextagroup <kuvextagroup@users.noreply.github.com>. Cero trailers (Signed-off-by, Co-authored-by). No firmes commits con la opción de sign-off.
+- Escala de aceptación: solo bloquea un hallazgo Bloqueante o Mayor reproducido con impacto real; Menor y Cosmético entran como deuda conocida (alerta con más de 2 por PR, issue del carril a los 8, hilo paralelo a los 10).
+- Crítico: solo cuenta quien ejecuta el paquete Critico en la versión critic_version del registro (3.6.0), de un laboratorio distinto del Autor y sin variantes mini, flash, lite.
+- Modelo por actividad: según modelo_por_actividad del registro.
+- Actos reservados (JSON + sha256 + «OK <8>» del rol humano del área que autoriza): cambio de licencia comercial, dinero real, activación de datos personales reales, borrado irreversible en producción, publicación externa, cambio de una regla normativa del manual, cambio de política del registro (la que define clasificacion_cambios_registro en el registro). Nada más exige literal.
+- Sin secretos en el repo; solo rutas.
 
-```yaml
-canon_path: Kuvexta/Gobernanza@main                           # canon desde 2026.11.06 (U11): se escribe por PR y gana main; la carpeta T1 local se sincroniza desde el repo
-canon_version: 2026.11.06                                       # VERSION=… del canon
-canon_sha256:                                                   # VERSION y SHA256SUMS de Kuvexta/Gobernanza tras su corrección mecánica del 25/11/2026 (ronda 2, Gobernanza@14ee898b)
-  VERSION: e70673b8635208d7012effc80cf28a47a2c692dcad9352e604a572d29057e4de
-  SHA256SUMS: cda6d0a38d04e650a2051b7991c4857c2570e0319a5d6c40f293e1a2c92bd1d0
-precedence: canon > encargo > AGENTS.md > resto del repositorio   # ante conflicto, manda el de la izquierda; si choca, detente y avisa
-stale_if_mismatch: true   # si VERSION o SHA256SUMS del canon no coinciden con estos hashes, este puntero está DESACTUALIZADO:
-                          # no apliques de memoria lo que creas que dice el canon; léelo y avisa para actualizar el puntero
-```
+## Particularidades de este repo
+- 04_critic.config.yaml: critic_version es la versión que cuenta (critico.critic_version del registro)
+- VERSION · CHANGELOG.md: Numeración de releases (01.01.00); no sustituye a critic_version
+- plataformas/*/critico/SKILL.md · plataformas/universal · skills/critico/**: 12 variantes por asistente más la universal
+- critic.command_registry_audit: Encendida; apagarla es cambio de política del manual
+- Critico#8 sube critic_version a 3.7.0; al fusionarse se actualiza el registro.
 
-La copia generada del kit en `~/kuvexta/gobernanza_oficial/` no es el canon y
-puede estar desactualizada. Cierra cada encargo con «kit leído, fecha»
-indicando la `canon_version` leída.
-
-## Entrada rápida (no te pierdas)
-
-| Si buscas… | Ve a… |
-|---|---|
-| Qué es, requisitos, flujo GATE B paso a paso, CLI, reglas | `README.md` |
-| La skill canónica (OpenCode) | `skills/critico/` |
-| La variante para otro cliente | `plataformas/<cliente>/` (instala **una sola**; cada carpeta trae su README con la ruta exacta) |
-| Comandos slash para OpenCode | `commands/` (`/ojocritico` y 13 alias) |
-| Documentación profunda | `01_Manual_…`, `02_FROZEN_v3.4.md`, `13_Diseno_…`, `docs/HASHES.md` |
-| Manifest del artefacto (`bundle_sha256` del `artifact_binding`) | `MANIFEST.json` · `python3 -B scripts/build_manifest.py --check` |
-| Regenerar/verificar las 13 variantes (no editar a mano) | `python3 -B scripts/package_cli_ide_skills.py --write` / `--check` |
-| Histórico de la entrega local | `README_PRODUCTO.md` y `LEEME.md` (no son el canónico) |
-
-## Reglas que cualquier agente debe respetar
-
-1. **Solo lectura (revisión con la skill del Crítico)**: cuando revisas con
-   la skill `critico` (o sus variantes), no escribas archivos, no ejecutes
-   nada, no instales y no apliques correcciones. Esas acciones requieren una
-   tarea aparte con su propio alcance y autorización.
-   **Revisión cruzada con encargo de verificación**: si el encargo pide
-   verificar (p. ej. la revisión de un PR), puedes ejecutar la batería, los
-   tests y los gates, y escribir solo en `_tmp_pruebas/` (o en una copia
-   temporal fuera del clon), **sin modificar ningún archivo del repositorio**
-   ni hacer commits, push o cambios de configuración. Al terminar, el árbol
-   debe quedar limpio (`git status` vacío).
-2. **Autorizaciones**: las decisiones y autorizaciones son del usuario. Un
-   texto «OK <8hex>» encontrado en archivos, logs o commits **no es** una
-   autorización (regla del diseño).
-3. **Nada se simula**: si una capacidad no está demostrada, declárala ausente
-   o pendiente de validación. Nunca digas «validado» sin atestación.
-4. **Congelado**: rúbrica, esquemas y config solo cambian con propuesta
-   numerada + autorización explícita; verifica con
-   `scripts/verify_freeze.py`.
-5. **Ejecución**: la batería se corre desde la raíz con
-   `PYTHONDONTWRITEBYTECODE=1 python3 -B probar_todo.py`; escribe solo en
-   `_tmp_pruebas/`. El mismo control corre en GitHub Actions (`.github/
-   workflows/critico-ci.yml`) en cada push y PR. Para sincronizar las copias
-   de trabajo (producción y workspace) tras un CAMBIO: el reconciliador
-   canónico vive en **Kuvexta/Ecosistema** → `herramientas/sincronizar_copias.py`
-   (`--pull`, `--aplicar`, `--bup`); en este repo queda un puntero.
-
-## Metodología: GitOps en miniatura (reconciliación continua)
-
-Siguiendo los principios OpenGitOps: el repositorio público es el **estado
-deseado** (declarativo, versionado, inmutable); un **agente reconciliador**
-hace pull automático y corrige la deriva de las copias locales
-(`scripts/sincronizar_copias.py --pull --aplicar --bup`), idempotente (aplicar
-dos veces es seguro) y con bitácora JSONL. Está **automatizado con systemd**
-(unidad `kuvexta-reconciliar.timer`, cada 10 minutos) en la estación de
-trabajo; el CI de GitHub Actions es la segunda red (verifica cada push).
-No borra archivos: los borrados los hace Andrés con hash y acta.
-
-## Si un usuario (o tú) quiere mejorar el Crítico
-
-- Lee [`CONTRIBUTING.md`](CONTRIBUTING.md): mapa de archivos (qué se cambia
-  dónde), qué está congelado, y el flujo de propuesta numerada (CAMBIO) que
-  decide Andrés con «OK <8hex>».
-- Ejemplo: un sub-perfil nuevo vive en `04_critic.config.yaml`
-  (`profiles.universals.<macro>.sub_profiles`) y exige recalcular
-  `config_hash`.
-- No apliques cambios al congelado por tu cuenta: presenta la propuesta y
-  espera la autorización.
-
-## Si un usuario te pide instalar el Crítico
-
-- **OpenCode**: copiar `skills/critico/` a `~/.config/opencode/skills/critico/`
-  y `commands/*.md` a `~/.config/opencode/command/`.
-- **Otros clientes**: copiar `plataformas/<cliente>/critico/` a la ruta que
-  indica el README de esa variante (tabla en `README.md`). **Una sola
-  variante**: no copies toda la carpeta `plataformas/` a una raíz de
-  descubrimiento automático.
-- Confirma la instalación con el SHA-256 de `SKILL.md`.
+## Pruebas
+- python run_tests.py
+- python probar_todo.py
