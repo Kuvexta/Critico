@@ -592,7 +592,7 @@ def acceptance(files):
               and BASE_HASH.encode() in files[prefix+"README.es.md"],
               "Historical package hash is disclosed in both READMEs")
         license_text = files[prefix+"LICENSE"]
-        check(prefix + "proprietary-license", b"LicenseRef-Kuvexta-Proprietary" in license_text
+        check(prefix + "proprietary-license", b"LicenseRef-KUVEXTA-Proprietary" in license_text
               and b"Apache License" not in license_text,
               "Variant LICENSE is the proprietary text, not Apache-2.0")
         if item["control"] == "openai":

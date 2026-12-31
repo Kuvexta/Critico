@@ -51,7 +51,7 @@ def test_02_gitattributes_sin_catalogo_de_licencia_pendiente():
     assert "docs/en/licensing/" not in attrs
     license_text = (BASE / "LICENSE").read_text(encoding="utf-8")
     assert "Apache License" not in license_text
-    assert "LicenseRef-Kuvexta-Proprietary" in license_text
+    assert "LicenseRef-KUVEXTA-Proprietary" in license_text
 
 
 @pytest.mark.parametrize("script", SCRIPTS)

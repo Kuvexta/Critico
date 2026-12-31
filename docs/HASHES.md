@@ -21,7 +21,7 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | probar_todo.py | vigente | 0dd5c30534e9bd568f5d679c41e53dce304cb6ee83d09a797e2f0df284e30248 |
 | run_tests.py | vigente | 0268e49fac93956c3cf6eaf95d8d0f2febc7bf40a27e33f20b8bd198c9abacf5 |
 | requirements.txt | vigente | dc961ede1b0c1f376a9fbdd02b429d0e744a9e2678289b3b931f2b74a2523e59 |
-| LICENSE | vigente | a195d296a068aea582072f4c4d0b163cde18f7e8a6e0dbee4afe5125678d55cf |
+| LICENSE | vigente | 5e85f390307d61bd09838ce7b26962abb6ea96dccc19a9f851a384aaea804dc3 |
 | docs/SUITE_BASELINE | vigente | 5f8064636753265c7f1b1ee075df77e1ae9bce7e94831de583784a0c13eb902f |
 | AGENTS.md | vigente | 6c2996742e574db88753963ca9a768754731a8940dcac9729e04f21c53b66ba8 |
 | tests/requirements.txt | vigente | 5bdf37e2e28251b8064532a50142344235098315ed7804d76f89e39f69d166cb |
