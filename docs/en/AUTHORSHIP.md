@@ -9,7 +9,7 @@ authorship of Python, its dependencies, standard third-party license texts, or
 other third-party material to Kuvexta. Those notices are preserved in
 [`THIRD_PARTY_NOTICES.md`](../../THIRD_PARTY_NOTICES.md).
 
-Copyright in this tree is attributed to **The Kuvexta Authors** (see
+Copyright in this tree is attributed to **KUVEXTA GROUP** (see
 [`NOTICE`](../../NOTICE) and [`AUTHORS`](../../AUTHORS)).
 
 This tree is distributed under the proprietary license

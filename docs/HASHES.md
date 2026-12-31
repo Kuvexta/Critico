@@ -15,14 +15,14 @@ documentación (BUP `docs/POLITICA_DOCUMENTACION.md` v2.1).
 | INCIDENTES.md | vigente | 131db8c09483f1082a4d172a299e651d9b00f808a1cc591aafb2b48c9ea7aff3 |
 | README_PRODUCTO.md | vigente | e5b7d2d4df361e3f356217359df408300f242a939a8767ee270eeeff96b7f305 |
 | LEEME.md | vigente | 949d2291fc87c8fd60c70c8bad71562f5fe1ff5144fe6d3366f6496293d03c2f |
-| AUTORIA.md | vigente | 002788fb19e0b11e6c4140d53400760a8418a185e9e37b7f431b1fe4af91378b |
+| AUTORIA.md | vigente | 5188e229f2441bc9e32ed00a6d2b19176510ada4ac70c05f9331c5eb10d5dadf |
 | critico_cli.py | vigente | 477bc65d241a9831e4535daa95f14ab59f9b1e0d8780812a6b21ea5e2d3b6c59 |
 | critic_i18n.py | vigente | e6e39695a68399734196f18f85ab47a9ca718e80a3cc3e247ff0e0c6ce022323 |
 | probar_todo.py | vigente | 0dd5c30534e9bd568f5d679c41e53dce304cb6ee83d09a797e2f0df284e30248 |
 | run_tests.py | vigente | 0268e49fac93956c3cf6eaf95d8d0f2febc7bf40a27e33f20b8bd198c9abacf5 |
 | requirements.txt | vigente | dc961ede1b0c1f376a9fbdd02b429d0e744a9e2678289b3b931f2b74a2523e59 |
-| LICENSE | vigente | a195d296a068aea582072f4c4d0b163cde18f7e8a6e0dbee4afe5125678d55cf |
-| docs/SUITE_BASELINE | vigente | 5f8064636753265c7f1b1ee075df77e1ae9bce7e94831de583784a0c13eb902f |
+| LICENSE | vigente | 5e85f390307d61bd09838ce7b26962abb6ea96dccc19a9f851a384aaea804dc3 |
+| docs/SUITE_BASELINE | vigente | ce8bafb38615aeb5d44ebbabe78ec14ac35a5de87bdc5ad5ea82a72656024ce4 |
 | AGENTS.md | vigente | 6c2996742e574db88753963ca9a768754731a8940dcac9729e04f21c53b66ba8 |
 | tests/requirements.txt | vigente | 5bdf37e2e28251b8064532a50142344235098315ed7804d76f89e39f69d166cb |
 | docs/guia_subperfil_ops_cosecha.md | vigente | f2b6b30a2928764d1760a6c1a8b02156eee11c8964701e641ed634bd02574f69 |
