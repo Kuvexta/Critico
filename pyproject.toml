@@ -9,7 +9,7 @@ description = "El Crítico — metodología congelada de análisis, GATE B y gob
 readme = "README.md"
 requires-python = ">=3.10"
 license = {file = "LICENSE"}
-authors = [{name = "Kuvexta"}]
+authors = [{name = "KUVEXTA GROUP"}]
 keywords = ["critical-review", "gate-b", "governance", "decision-support", "critique"]
 classifiers = [
     "Development Status :: 4 - Beta",

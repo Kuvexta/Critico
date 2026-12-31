@@ -7,7 +7,7 @@ la autoría de Python, sus dependencias, los textos estándar de licencias de
 terceros ni otros materiales ajenos. Esos materiales conservan sus propios
 avisos, recogidos en [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-El copyright de este árbol se atribuye a **The Kuvexta Authors** (ver
+El copyright de este árbol se atribuye a **KUVEXTA GROUP** (ver
 [`NOTICE`](NOTICE) y [`AUTHORS`](AUTHORS)).
 
 Este árbol se distribuye bajo la licencia propietaria
